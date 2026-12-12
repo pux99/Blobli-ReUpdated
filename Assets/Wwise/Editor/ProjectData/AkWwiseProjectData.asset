@@ -1,0 +1,1133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7910f8664bf3a7f4ca1d7daa9121632f, type: 3}
+  m_Name: AkWwiseProjectData
+  m_EditorClassIdentifier: AK.Wwise.Unity.API.Editor::AkWwiseProjectData
+  AcousticTextureWwu:
+  - PhysicalPath: Virtual Acoustics\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Virtual Acoustics
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: dcf764ba650cdd4ab905b1f8f3fb7c10
+    ParentPath: Virtual Acoustics\Default Work Unit
+    guid: dcf764ba650cdd4ab905b1f8f3fb7c10
+    GuidInternal: 
+    m_lastTime: -8584096744208672704
+    List: []
+  - PhysicalPath: Virtual Acoustics\Factory Acoustic Textures.wwu
+    PathAndIcons:
+    - ElementName: Virtual Acoustics
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Factory Acoustic Textures
+      ObjectType: 12
+      guid: 6b663d46a83ca54f8b4a5fef12b883f6
+    ParentPath: Virtual Acoustics\Factory Acoustic Textures
+    guid: 6b663d46a83ca54f8b4a5fef12b883f6
+    GuidInternal: 
+    m_lastTime: -8584096744208662689
+    List:
+    - name: Acoustic_Banner
+      guid: f2532d2fccda8e408b8898b1b52a26d6
+      id: 4168643977
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Acoustic_Banner
+        ObjectType: 15
+        guid: f2532d2fccda8e408b8898b1b52a26d6
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Acoustic_Banner
+    - name: Anechoic
+      guid: 32c20a8be202de4ebeacfdd1a900e3ed
+      id: 1873957695
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Anechoic
+        ObjectType: 15
+        guid: 32c20a8be202de4ebeacfdd1a900e3ed
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Anechoic
+    - name: Brick
+      guid: a9a586b004f2534ca838bdb18b18f6d6
+      id: 504532776
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Brick
+        ObjectType: 15
+        guid: a9a586b004f2534ca838bdb18b18f6d6
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Brick
+    - name: Carpet
+      guid: 8975223456dc604296c4b9f4b669092b
+      id: 2412606308
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Carpet
+        ObjectType: 15
+        guid: 8975223456dc604296c4b9f4b669092b
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Carpet
+    - name: Concrete
+      guid: 001cf85c9628e04aaf7c3080bdaba682
+      id: 841620460
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Concrete
+        ObjectType: 15
+        guid: 001cf85c9628e04aaf7c3080bdaba682
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Concrete
+    - name: Cork_Tiles
+      guid: 19c9d2305f92434189063dbb3c4ae5e2
+      id: 3195498748
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Cork_Tiles
+        ObjectType: 15
+        guid: 19c9d2305f92434189063dbb3c4ae5e2
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Cork_Tiles
+    - name: Curtains
+      guid: 339ee6f8975c6849b508a1535f2d66e8
+      id: 2928161104
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Curtains
+        ObjectType: 15
+        guid: 339ee6f8975c6849b508a1535f2d66e8
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Curtains
+    - name: Drywall
+      guid: f4e3a4680b4c8746a8b8a84db93dbc8f
+      id: 3670307564
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Drywall
+        ObjectType: 15
+        guid: f4e3a4680b4c8746a8b8a84db93dbc8f
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Drywall
+    - name: Fabric
+      guid: 32d581836edbed4ea7a3bc7b0a0b8ba8
+      id: 1970351858
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Fabric
+        ObjectType: 15
+        guid: 32d581836edbed4ea7a3bc7b0a0b8ba8
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Fabric
+    - name: Mountain
+      guid: 313793c51a00b44a98dd9b033a8c8eab
+      id: 513139656
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Mountain
+        ObjectType: 15
+        guid: 313793c51a00b44a98dd9b033a8c8eab
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Mountain
+    - name: Textures
+      guid: a3121e7828e3df4a8bba5fb89c74031d
+      id: 1276632493
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures
+    - name: Tile
+      guid: c4da82a82a13b747ba9db9907ba29cc0
+      id: 2637588553
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Tile
+        ObjectType: 15
+        guid: c4da82a82a13b747ba9db9907ba29cc0
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Tile
+    - name: Wood
+      guid: 96bcff1fe76f9e48ba6c7c14a71391ae
+      id: 2058049674
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Wood
+        ObjectType: 15
+        guid: 96bcff1fe76f9e48ba6c7c14a71391ae
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Wood
+    - name: Wood_Bright
+      guid: e5d1857ba2c1634e9a13cec54b641adc
+      id: 4262522749
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Wood_Bright
+        ObjectType: 15
+        guid: e5d1857ba2c1634e9a13cec54b641adc
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Wood_Bright
+    - name: Wood_Deep
+      guid: 8e474652dac50c4ea0dec98d1479529a
+      id: 1755085759
+      PathAndIcons:
+      - ElementName: Virtual Acoustics
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Acoustic Textures
+        ObjectType: 12
+        guid: 6b663d46a83ca54f8b4a5fef12b883f6
+      - ElementName: Textures
+        ObjectType: 4
+        guid: a3121e7828e3df4a8bba5fb89c74031d
+      - ElementName: Wood_Deep
+        ObjectType: 15
+        guid: 8e474652dac50c4ea0dec98d1479529a
+      Path: Virtual Acoustics\Factory Acoustic Textures\Textures\Wood_Deep
+  AuxBusWwu:
+  - PhysicalPath: Master-Mixer Hierarchy\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Master-Mixer Hierarchy
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 2452a61eaf1afb4f8bf4eb5c837966ba
+    ParentPath: Master-Mixer Hierarchy\Default Work Unit
+    guid: 2452a61eaf1afb4f8bf4eb5c837966ba
+    GuidInternal: 
+    m_lastTime: -8584045121888840954
+    List:
+    - name: Aux_Altar
+      guid: b3a093916c888c45b9599265f1534f9a
+      id: 4257682588
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 2452a61eaf1afb4f8bf4eb5c837966ba
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: Aux_Altar
+        ObjectType: 1
+        guid: b3a093916c888c45b9599265f1534f9a
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Aux_Altar
+    - name: Bus_AMB
+      guid: bdfb3a0a5a10434faab169d28736a5c9
+      id: 17439960
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 2452a61eaf1afb4f8bf4eb5c837966ba
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: Bus_SFX
+        ObjectType: 2
+        guid: 82cca4e5b3bd02418a361822b0e5d416
+      - ElementName: Bus_AMB
+        ObjectType: 2
+        guid: bdfb3a0a5a10434faab169d28736a5c9
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Bus_SFX\Bus_AMB
+    - name: Bus_Player
+      guid: 5f0148c4a61b394390e499ece8c48126
+      id: 2597388375
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 2452a61eaf1afb4f8bf4eb5c837966ba
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: Bus_SFX
+        ObjectType: 2
+        guid: 82cca4e5b3bd02418a361822b0e5d416
+      - ElementName: Bus_Player
+        ObjectType: 2
+        guid: 5f0148c4a61b394390e499ece8c48126
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Bus_SFX\Bus_Player
+    - name: Bus_SFX
+      guid: 82cca4e5b3bd02418a361822b0e5d416
+      id: 3895923845
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 2452a61eaf1afb4f8bf4eb5c837966ba
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: Bus_SFX
+        ObjectType: 2
+        guid: 82cca4e5b3bd02418a361822b0e5d416
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Bus_SFX
+    - name: Bus_UI
+      guid: af2c2eea5117e448a2f19e7c0ba29845
+      id: 1746463750
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 2452a61eaf1afb4f8bf4eb5c837966ba
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: Bus_UI
+        ObjectType: 2
+        guid: af2c2eea5117e448a2f19e7c0ba29845
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Bus_UI
+    - name: Master Audio Bus
+      guid: d8a41415a61d2a41a17e75ca0c2149f3
+      id: 3803692087
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 2452a61eaf1afb4f8bf4eb5c837966ba
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus
+  BankWwu:
+  - PhysicalPath: SoundBanks\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: SoundBanks
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: a33d8d7edcdae84fb1d3b2d4c8f09ca4
+    ParentPath: SoundBanks\Default Work Unit
+    guid: a33d8d7edcdae84fb1d3b2d4c8f09ca4
+    GuidInternal: 
+    m_lastTime: -8584044990113265147
+    List:
+    - name: UIBank
+      guid: af37d5dd213d1c419f142e69a3913302
+      id: 4290415453
+      PathAndIcons:
+      - ElementName: SoundBanks
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: a33d8d7edcdae84fb1d3b2d4c8f09ca4
+      - ElementName: UIBank
+        ObjectType: 7
+        guid: af37d5dd213d1c419f142e69a3913302
+      Path: SoundBanks\Default Work Unit\UIBank
+  EventWwu:
+  - PhysicalPath: Events\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Events
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 8118fa4a5de1ec41be8253c776b65886
+    ParentPath: Events\Default Work Unit
+    guid: 8118fa4a5de1ec41be8253c776b65886
+    GuidInternal: 
+    m_lastTime: -8584045121888873387
+    List:
+    - name: Play_Ambience
+      guid: 408afe09174e4f4b9d938c68c06bfa65
+      id: 278617630
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Play_Ambience
+        ObjectType: 3
+        guid: 408afe09174e4f4b9d938c68c06bfa65
+      Path: Events\Default Work Unit\Play_Ambience
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Play_Death
+      guid: ab1e100aafee364690ea6226b52df3e5
+      id: 1172822028
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Play_Death
+        ObjectType: 3
+        guid: ab1e100aafee364690ea6226b52df3e5
+      Path: Events\Default Work Unit\Play_Death
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Play_Footstep
+      guid: 59a28a390d44514a9f8e607a4acd5312
+      id: 1602358412
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Play_Footstep
+        ObjectType: 3
+        guid: 59a28a390d44514a9f8e607a4acd5312
+      Path: Events\Default Work Unit\Play_Footstep
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Play_Gem_Pickup
+      guid: 05d246c8135a7745b0e857955acc2a76
+      id: 854025974
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Play_Gem_Pickup
+        ObjectType: 3
+        guid: 05d246c8135a7745b0e857955acc2a76
+      Path: Events\Default Work Unit\Play_Gem_Pickup
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Play_Key_Place
+      guid: fdbf7c5704d2d947b9b25812cb9044fe
+      id: 2056405891
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Play_Key_Place
+        ObjectType: 3
+        guid: fdbf7c5704d2d947b9b25812cb9044fe
+      Path: Events\Default Work Unit\Play_Key_Place
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Play_Shadow_Place
+      guid: 61404f737e421141b259fdd98493a0d7
+      id: 2757316086
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Play_Shadow_Place
+        ObjectType: 3
+        guid: 61404f737e421141b259fdd98493a0d7
+      Path: Events\Default Work Unit\Play_Shadow_Place
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Play_UI_Click
+      guid: cdb15fefe50cd24895d2711019bc760a
+      id: 1749424733
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Play_UI_Click
+        ObjectType: 3
+        guid: cdb15fefe50cd24895d2711019bc760a
+      Path: Events\Default Work Unit\Play_UI_Click
+      maxAttenuation: 0
+      maxDuration: 0.2509745
+      minDuration: 0.22359288
+    - name: Play_UI_Hover
+      guid: 384b211dff7cb841a34184b227ae0ab6
+      id: 1339559671
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Play_UI_Hover
+        ObjectType: 3
+        guid: 384b211dff7cb841a34184b227ae0ab6
+      Path: Events\Default Work Unit\Play_UI_Hover
+      maxAttenuation: 0
+      maxDuration: 0.1321424
+      minDuration: 0.1177255
+    - name: Play_Win
+      guid: d74c6de984bebc469cab57291f23d18f
+      id: 2955987680
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Play_Win
+        ObjectType: 3
+        guid: d74c6de984bebc469cab57291f23d18f
+      Path: Events\Default Work Unit\Play_Win
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Set_Recinto_Altar
+      guid: 88ab6e4bffae8648a38a373825222984
+      id: 988945195
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Set_Recinto_Altar
+        ObjectType: 3
+        guid: 88ab6e4bffae8648a38a373825222984
+      Path: Events\Default Work Unit\Set_Recinto_Altar
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Set_Recinto_Exterior
+      guid: 152693c4850b144a97cddb1095d44481
+      id: 2332336147
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Set_Recinto_Exterior
+        ObjectType: 3
+        guid: 152693c4850b144a97cddb1095d44481
+      Path: Events\Default Work Unit\Set_Recinto_Exterior
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Stop_Ambience
+      guid: 03d6c0c9d6b42e48abee607fa8e1a0db
+      id: 2477713992
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Stop_Ambience
+        ObjectType: 3
+        guid: 03d6c0c9d6b42e48abee607fa8e1a0db
+      Path: Events\Default Work Unit\Stop_Ambience
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+  RtpcWwu:
+  - PhysicalPath: Game Parameters\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Game Parameters
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: fcbbdf2aa85f924cb8b3b19989225ed7
+    ParentPath: Game Parameters\Default Work Unit
+    guid: fcbbdf2aa85f924cb8b3b19989225ed7
+    GuidInternal: 
+    m_lastTime: -8584045121888851418
+    List:
+    - name: SunExposure
+      guid: d3e1de7de7c70948b0106fe3537f4820
+      id: 2144980322
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: fcbbdf2aa85f924cb8b3b19989225ed7
+      - ElementName: SunExposure
+        ObjectType: 13
+        guid: d3e1de7de7c70948b0106fe3537f4820
+      Path: Game Parameters\Default Work Unit\SunExposure
+    - name: Turns
+      guid: ee6c7eba3bb0bf4d9de91896de94aebf
+      id: 1557597807
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: fcbbdf2aa85f924cb8b3b19989225ed7
+      - ElementName: Turns
+        ObjectType: 13
+        guid: ee6c7eba3bb0bf4d9de91896de94aebf
+      Path: Game Parameters\Default Work Unit\Turns
+  - PhysicalPath: Game Parameters\Factory Soundseed Air Game Syncs.wwu
+    PathAndIcons:
+    - ElementName: Game Parameters
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Factory Soundseed Air Game Syncs
+      ObjectType: 12
+      guid: 5577163b42fb8b4598bf96f557afb3b9
+    ParentPath: Game Parameters\Factory Soundseed Air Game Syncs
+    guid: 5577163b42fb8b4598bf96f557afb3b9
+    GuidInternal: 
+    m_lastTime: -8584096744208789028
+    List:
+    - name: SS_Air_Fear
+      guid: 59062ef746431c4ea1b1dab46a05101e
+      id: 1351367891
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Soundseed Air Game Syncs
+        ObjectType: 12
+        guid: 5577163b42fb8b4598bf96f557afb3b9
+      - ElementName: SS_Air_Fear
+        ObjectType: 13
+        guid: 59062ef746431c4ea1b1dab46a05101e
+      Path: Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Fear
+    - name: SS_Air_Freefall
+      guid: 37fe2d2f9e4f944d83d853cca39781ad
+      id: 3002758120
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Soundseed Air Game Syncs
+        ObjectType: 12
+        guid: 5577163b42fb8b4598bf96f557afb3b9
+      - ElementName: SS_Air_Freefall
+        ObjectType: 13
+        guid: 37fe2d2f9e4f944d83d853cca39781ad
+      Path: Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Freefall
+    - name: SS_Air_Fury
+      guid: dc79aea23acaba4696529986c322a87b
+      id: 1029930033
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Soundseed Air Game Syncs
+        ObjectType: 12
+        guid: 5577163b42fb8b4598bf96f557afb3b9
+      - ElementName: SS_Air_Fury
+        ObjectType: 13
+        guid: dc79aea23acaba4696529986c322a87b
+      Path: Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Fury
+    - name: SS_Air_Month
+      guid: 45b4e209a3c47f44b3ca818a1d925ef7
+      id: 2648548617
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Soundseed Air Game Syncs
+        ObjectType: 12
+        guid: 5577163b42fb8b4598bf96f557afb3b9
+      - ElementName: SS_Air_Month
+        ObjectType: 13
+        guid: 45b4e209a3c47f44b3ca818a1d925ef7
+      Path: Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Month
+    - name: SS_Air_Presence
+      guid: 1a81b7e32f7b0f49b44f5fe51b468041
+      id: 3847924954
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Soundseed Air Game Syncs
+        ObjectType: 12
+        guid: 5577163b42fb8b4598bf96f557afb3b9
+      - ElementName: SS_Air_Presence
+        ObjectType: 13
+        guid: 1a81b7e32f7b0f49b44f5fe51b468041
+      Path: Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Presence
+    - name: SS_Air_RPM
+      guid: ab9048a3d5b92645a64d5290c43ef2dc
+      id: 822163944
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Soundseed Air Game Syncs
+        ObjectType: 12
+        guid: 5577163b42fb8b4598bf96f557afb3b9
+      - ElementName: SS_Air_RPM
+        ObjectType: 13
+        guid: ab9048a3d5b92645a64d5290c43ef2dc
+      Path: Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_RPM
+    - name: SS_Air_Size
+      guid: efeb291393a12e47a38c64668b494879
+      id: 3074696722
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Soundseed Air Game Syncs
+        ObjectType: 12
+        guid: 5577163b42fb8b4598bf96f557afb3b9
+      - ElementName: SS_Air_Size
+        ObjectType: 13
+        guid: efeb291393a12e47a38c64668b494879
+      Path: Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Size
+    - name: SS_Air_Storm
+      guid: db8c3fe9d1063747acaf7cd44bbed783
+      id: 3715662592
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Soundseed Air Game Syncs
+        ObjectType: 12
+        guid: 5577163b42fb8b4598bf96f557afb3b9
+      - ElementName: SS_Air_Storm
+        ObjectType: 13
+        guid: db8c3fe9d1063747acaf7cd44bbed783
+      Path: Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Storm
+    - name: SS_Air_TimeOfDay
+      guid: 2ca76f537e8c8b4cae03ef34fdadc314
+      id: 3203397129
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Soundseed Air Game Syncs
+        ObjectType: 12
+        guid: 5577163b42fb8b4598bf96f557afb3b9
+      - ElementName: SS_Air_TimeOfDay
+        ObjectType: 13
+        guid: 2ca76f537e8c8b4cae03ef34fdadc314
+      Path: Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_TimeOfDay
+    - name: SS_Air_Turbulence
+      guid: 197ba8edaa73a0409f192073606db710
+      id: 4160247818
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Factory Soundseed Air Game Syncs
+        ObjectType: 12
+        guid: 5577163b42fb8b4598bf96f557afb3b9
+      - ElementName: SS_Air_Turbulence
+        ObjectType: 13
+        guid: 197ba8edaa73a0409f192073606db710
+      Path: Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Turbulence
+  StateWwu:
+  - PhysicalPath: States\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: States
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 4e0cc2e607f32d4294cd91708460a361
+    ParentPath: States\Default Work Unit
+    guid: 4e0cc2e607f32d4294cd91708460a361
+    GuidInternal: 
+    m_lastTime: -8584045121876422314
+    List:
+    - name: Recinto
+      guid: 852cb17b14324d41b37934a4eb45b25f
+      id: 243029935
+      PathAndIcons:
+      - ElementName: States
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 4e0cc2e607f32d4294cd91708460a361
+      - ElementName: Recinto
+        ObjectType: 9
+        guid: 852cb17b14324d41b37934a4eb45b25f
+      Path: States\Default Work Unit\Recinto
+      values:
+      - name: Altar
+        guid: da0ef17e4231374cba920dee88f11f94
+        id: 338315243
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 4e0cc2e607f32d4294cd91708460a361
+        - ElementName: Recinto
+          ObjectType: 9
+          guid: 852cb17b14324d41b37934a4eb45b25f
+        - ElementName: Altar
+          ObjectType: 8
+          guid: da0ef17e4231374cba920dee88f11f94
+      - name: Exterior
+        guid: 615065d33cf2d9469457f70bdf20124a
+        id: 2213992659
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 4e0cc2e607f32d4294cd91708460a361
+        - ElementName: Recinto
+          ObjectType: 9
+          guid: 852cb17b14324d41b37934a4eb45b25f
+        - ElementName: Exterior
+          ObjectType: 8
+          guid: 615065d33cf2d9469457f70bdf20124a
+      - name: None
+        guid: a116119cbc62314b9a32134a25a98012
+        id: 748895195
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 4e0cc2e607f32d4294cd91708460a361
+        - ElementName: Recinto
+          ObjectType: 9
+          guid: 852cb17b14324d41b37934a4eb45b25f
+        - ElementName: None
+          ObjectType: 8
+          guid: a116119cbc62314b9a32134a25a98012
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+  SwitchWwu:
+  - PhysicalPath: Switches\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Switches
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 5d5515dc624b194cbfabdd126bf3f523
+    ParentPath: Switches\Default Work Unit
+    guid: 5d5515dc624b194cbfabdd126bf3f523
+    GuidInternal: 
+    m_lastTime: -8584045121876406655
+    List:
+    - name: Fauna
+      guid: 7f0ee33ab25c8a4692bc62481f1e3766
+      id: 2271742428
+      PathAndIcons:
+      - ElementName: Switches
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5d5515dc624b194cbfabdd126bf3f523
+      - ElementName: Fauna
+        ObjectType: 11
+        guid: 7f0ee33ab25c8a4692bc62481f1e3766
+      Path: Switches\Default Work Unit\Fauna
+      values:
+      - name: Active
+        guid: 96d0e4e6ad7f1d4598f1ae02f03dedc1
+        id: 58138747
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 5d5515dc624b194cbfabdd126bf3f523
+        - ElementName: Fauna
+          ObjectType: 11
+          guid: 7f0ee33ab25c8a4692bc62481f1e3766
+        - ElementName: Active
+          ObjectType: 10
+          guid: 96d0e4e6ad7f1d4598f1ae02f03dedc1
+      - name: Silent
+        guid: de97f2e7fdcf5243b8c7f89b88ca5713
+        id: 3160623154
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 5d5515dc624b194cbfabdd126bf3f523
+        - ElementName: Fauna
+          ObjectType: 11
+          guid: 7f0ee33ab25c8a4692bc62481f1e3766
+        - ElementName: Silent
+          ObjectType: 10
+          guid: de97f2e7fdcf5243b8c7f89b88ca5713
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: Tile
+      guid: 97f9cf07ed43fd448163c39a32029acb
+      id: 2637588553
+      PathAndIcons:
+      - ElementName: Switches
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5d5515dc624b194cbfabdd126bf3f523
+      - ElementName: Tile
+        ObjectType: 11
+        guid: 97f9cf07ed43fd448163c39a32029acb
+      Path: Switches\Default Work Unit\Tile
+      values:
+      - name: Ground
+        guid: 8133e8d186b8cd46b6e9392c9cb6d214
+        id: 2528658256
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 5d5515dc624b194cbfabdd126bf3f523
+        - ElementName: Tile
+          ObjectType: 11
+          guid: 97f9cf07ed43fd448163c39a32029acb
+        - ElementName: Ground
+          ObjectType: 10
+          guid: 8133e8d186b8cd46b6e9392c9cb6d214
+      - name: Mushroom
+        guid: a3cafe0f2fddb04ab7e77bc9a8fdee56
+        id: 1941802987
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 5d5515dc624b194cbfabdd126bf3f523
+        - ElementName: Tile
+          ObjectType: 11
+          guid: 97f9cf07ed43fd448163c39a32029acb
+        - ElementName: Mushroom
+          ObjectType: 10
+          guid: a3cafe0f2fddb04ab7e77bc9a8fdee56
+      - name: Shadow
+        guid: ecf6a8577b08044ebbbaed1468c4411e
+        id: 3140781661
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 5d5515dc624b194cbfabdd126bf3f523
+        - ElementName: Tile
+          ObjectType: 11
+          guid: 97f9cf07ed43fd448163c39a32029acb
+        - ElementName: Shadow
+          ObjectType: 10
+          guid: ecf6a8577b08044ebbbaed1468c4411e
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: Zone
+      guid: 40669781c124f0408e82091b546dd8d5
+      id: 832057375
+      PathAndIcons:
+      - ElementName: Switches
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5d5515dc624b194cbfabdd126bf3f523
+      - ElementName: Zone
+        ObjectType: 11
+        guid: 40669781c124f0408e82091b546dd8d5
+      Path: Switches\Default Work Unit\Zone
+      values:
+      - name: Altar
+        guid: cf643d5b591a1c42b4d4bae04c3630c7
+        id: 338315243
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 5d5515dc624b194cbfabdd126bf3f523
+        - ElementName: Zone
+          ObjectType: 11
+          guid: 40669781c124f0408e82091b546dd8d5
+        - ElementName: Altar
+          ObjectType: 10
+          guid: cf643d5b591a1c42b4d4bae04c3630c7
+      - name: Field
+        guid: b91093831fe8bd4ea5e20671509d63c9
+        id: 514358619
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 5d5515dc624b194cbfabdd126bf3f523
+        - ElementName: Zone
+          ObjectType: 11
+          guid: 40669781c124f0408e82091b546dd8d5
+        - ElementName: Field
+          ObjectType: 10
+          guid: b91093831fe8bd4ea5e20671509d63c9
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+  TriggerWwu:
+  - PhysicalPath: Triggers\Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Triggers
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 442351161fcec64aabfe3ae2a29767a0
+    ParentPath: Triggers\Default Work Unit
+    guid: 442351161fcec64aabfe3ae2a29767a0
+    GuidInternal: 
+    m_lastTime: -8584096744208672704
+    List: []
+  ExpandedFileSystemItemIds: 
+  ExpandedWaapiItemIds: 06000000070000001700000018000000
+  AutoSyncSelection: 0
+  autoPopulateEnabled: 1
+  currentDataSource: 0
+  CurrentPluginConfig: 

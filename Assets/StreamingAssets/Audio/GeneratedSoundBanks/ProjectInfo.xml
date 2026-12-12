@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo>
+	<Project Name="Blobli" GUID="{ED9F224E-8508-4965-AF2B-79EF2D2A3F9A}" Generator="2023.1.19.8928"/>
+	<CacheRoot>../../../../Blobli_Wwise/.cache</CacheRoot>
+	<Platforms>
+		<Platform Name="Windows" GUID="{4C82EA36-D2B2-485E-A389-7F4B0F71D4D5}" BasePlatform="Windows" BasePlatformGUID="{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}" Path="../../../../Blobli_Wwise/GeneratedSoundBanks/Windows"/>
+	</Platforms>
+	<Languages>
+		<Language Name="English(US)" Id="684519430" GUID="{2D1B5C89-3D5E-43B0-8D30-05ECA16CDC15}" Default="true" UseAsStandIn="true"/>
+	</Languages>
+	<FileHash>{D5012AFE-3FFB-CDFF-73D0-B914D830406A}</FileHash>
+</ProjectInfo>

@@ -82,3 +82,14 @@ Blobli_Wwise/GeneratedSoundBanks/
 Blobli_Wwise/.wwiseLogs/
 # Originals.txt lo reescribe Wwise en cada guardado
 Blobli_Wwise/Originals.txt
+
+# Archivos locales de Codex
+AGENT.md
+AGENTS.md
+/PROGRESS.md
+/optimizations.md
+/sessions.md
+/sessions/
+/.agents/
+/.codex/
+/Plantilla Codex.zip
