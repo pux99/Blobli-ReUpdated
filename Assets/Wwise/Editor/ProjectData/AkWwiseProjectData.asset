@@ -24,7 +24,7 @@ MonoBehaviour:
     ParentPath: Virtual Acoustics\Default Work Unit
     guid: dcf764ba650cdd4ab905b1f8f3fb7c10
     GuidInternal: 
-    m_lastTime: -8584096744208672704
+    m_lastTime: -8584093513206087972
     List: []
   - PhysicalPath: Virtual Acoustics\Factory Acoustic Textures.wwu
     PathAndIcons:
@@ -37,7 +37,7 @@ MonoBehaviour:
     ParentPath: Virtual Acoustics\Factory Acoustic Textures
     guid: 6b663d46a83ca54f8b4a5fef12b883f6
     GuidInternal: 
-    m_lastTime: -8584096744208662689
+    m_lastTime: -8584093513206037940
     List:
     - name: Acoustic_Banner
       guid: f2532d2fccda8e408b8898b1b52a26d6
@@ -422,7 +422,7 @@ MonoBehaviour:
     ParentPath: SoundBanks\Default Work Unit
     guid: a33d8d7edcdae84fb1d3b2d4c8f09ca4
     GuidInternal: 
-    m_lastTime: -8584044312800832346
+    m_lastTime: -8584044183937235137
     List:
     - name: PlayerBank
       guid: a87018d870ded94ab8640897c9132cc4
@@ -464,7 +464,7 @@ MonoBehaviour:
     ParentPath: Events\Default Work Unit
     guid: 8118fa4a5de1ec41be8253c776b65886
     GuidInternal: 
-    m_lastTime: -8584045121888873387
+    m_lastTime: -8584044183937323717
     List:
     - name: Play_Ambience
       guid: 408afe09174e4f4b9d938c68c06bfa65
@@ -585,6 +585,23 @@ MonoBehaviour:
       maxAttenuation: 0
       maxDuration: 0.2509745
       minDuration: 0.22359288
+    - name: Play_UI_Click_Disabled
+      guid: 0b8625bbd3561242b39f360d18ff007f
+      id: 1099396976
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Play_UI_Click_Disabled
+        ObjectType: 3
+        guid: 0b8625bbd3561242b39f360d18ff007f
+      Path: Events\Default Work Unit\Play_UI_Click_Disabled
+      maxAttenuation: 0
+      maxDuration: 0.3870556
+      minDuration: 0.34482735
     - name: Play_UI_Hover
       guid: 384b211dff7cb841a34184b227ae0ab6
       id: 1339559671
@@ -634,8 +651,8 @@ MonoBehaviour:
         guid: 88ab6e4bffae8648a38a373825222984
       Path: Events\Default Work Unit\Set_Recinto_Altar
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Set_Recinto_Exterior
       guid: 152693c4850b144a97cddb1095d44481
       id: 2332336147
@@ -651,8 +668,8 @@ MonoBehaviour:
         guid: 152693c4850b144a97cddb1095d44481
       Path: Events\Default Work Unit\Set_Recinto_Exterior
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Stop_Ambience
       guid: 03d6c0c9d6b42e48abee607fa8e1a0db
       id: 2477713992
@@ -668,8 +685,8 @@ MonoBehaviour:
         guid: 03d6c0c9d6b42e48abee607fa8e1a0db
       Path: Events\Default Work Unit\Stop_Ambience
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
   RtpcWwu:
   - PhysicalPath: Game Parameters\Default Work Unit.wwu
     PathAndIcons:
@@ -723,7 +740,7 @@ MonoBehaviour:
     ParentPath: Game Parameters\Factory Soundseed Air Game Syncs
     guid: 5577163b42fb8b4598bf96f557afb3b9
     GuidInternal: 
-    m_lastTime: -8584096744208789028
+    m_lastTime: -8584093513210226067
     List:
     - name: SS_Air_Fear
       guid: 59062ef746431c4ea1b1dab46a05101e
@@ -1137,7 +1154,7 @@ MonoBehaviour:
     ParentPath: Triggers\Default Work Unit
     guid: 442351161fcec64aabfe3ae2a29767a0
     GuidInternal: 
-    m_lastTime: -8584096744208672704
+    m_lastTime: -8584093513206143201
     List: []
   ExpandedFileSystemItemIds: 
   ExpandedWaapiItemIds: 060000000700000017000000180000001d0000001e00000020000000250000003200000033000000

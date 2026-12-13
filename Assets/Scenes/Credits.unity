@@ -323,7 +323,6 @@ MonoBehaviour:
   m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
   m_RequiresDepthTexture: 0
   m_RequiresColorTexture: 0
-  m_Version: 2
   m_TaaSettings:
     m_Quality: 3
     m_FrameInfluence: 0.1
@@ -331,6 +330,7 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
 --- !u!1 &189221008
 GameObject:
   m_ObjectHideFlags: 0
@@ -3945,6 +3945,7 @@ GameObject:
   - component: {fileID: 1599292570}
   - component: {fileID: 1599292571}
   - component: {fileID: 1599292572}
+  - component: {fileID: 1599292573}
   m_Layer: 0
   m_Name: Menu
   m_TagString: Untagged
@@ -4045,6 +4046,26 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1599292573
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1599292569}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2a66e2110e4de447aa260773899999b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI.UIButtonSound
+  clickEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 9dfba31ce28b93b42b888c63a5e3ff04, type: 2}
+  disabledClickEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 8b10eeea106837549be68ff864b0396b, type: 2}
 --- !u!1 &1638531396
 GameObject:
   m_ObjectHideFlags: 0
