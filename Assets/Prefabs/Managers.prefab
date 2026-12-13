@@ -117,7 +117,7 @@ MonoBehaviour:
   sunTravelTurns: 12
   sunLeftX: -4
   sunRightX: 4
-  sunWidth: 1
+  sunLightLead: 0
 --- !u!114 &8763621949283579432
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -7,7 +7,6 @@ using Grid;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 using UnityEngine.Serialization;
 using UnityEngine.Tilemaps;
@@ -41,10 +40,10 @@ namespace Utilities
         private float sunLeftX = -4f;
         [SerializeField, FormerlySerializedAs("sunEndX"), Tooltip("Right endpoint of the travel path in world space.")]
         private float sunRightX = 4f;
-        [SerializeField, Min(0.1f), Tooltip("Width of the light bar in world units.")]
-        private float sunWidth = 1f;
+        [SerializeField, Min(0f), Tooltip("Distance from the sun pivot to the lit column in the direction of travel, in world units.")]
+        private float sunLightLead;
 
-        private float previousSunX;
+        private GridManager gridManager;
 
         public event Action OnStepTaken;
         public int TurnsTaken { get; private set; }
@@ -69,23 +68,15 @@ namespace Utilities
             if (altar.altar != null) altar.Awake(this);
         }
 
-        private void OnEnable()
-        {
-            if (sun != null)
-                RenderPipelineManager.beginCameraRendering += FitSunToCamera;
-        }
-
-        private void OnDisable()
-        {
-            RenderPipelineManager.beginCameraRendering -= FitSunToCamera;
-        }
-
         public void Beginning()
         {
          StartLevel();
         }
         private void StartLevel()
         {
+            if (sun != null)
+                gridManager = ServiceLocator.Instance.GetService<GridManager>();
+
             UpdateSunPosition();
             if (fungus != null)
             {
@@ -108,37 +99,17 @@ namespace Utilities
             if (sun == null) return;
 
             Vector3 position = sun.position;
-            previousSunX = position.x;
             position.x = Mathf.Lerp(SunStartX, SunEndX, SunProgress);
             sun.position = position;
-
-            Vector3 scale = sun.localScale;
-            scale.x = Mathf.Max(0.1f, sunWidth);
-            sun.localScale = scale;
         }
 
-        private void FitSunToCamera(ScriptableRenderContext context, Camera camera)
+        public bool IsTileInSunlight(Vector3Int cell)
         {
-            if (sun == null || !camera.orthographic || !camera.CompareTag("MainCamera")) return;
+            if (sun == null || !sun.gameObject.activeInHierarchy || gridManager == null) return false;
 
-            Vector3 position = sun.position;
-            position.y = camera.transform.position.y;
-            sun.position = position;
-
-            Vector3 scale = sun.localScale;
-            scale.y = 2f * camera.orthographicSize;
-            sun.localScale = scale;
-        }
-
-        public bool SunTouches(Bounds target, bool includeLastStep = false)
-        {
-            if (sun == null || !sun.gameObject.activeInHierarchy) return false;
-
-            float currentX = sun.position.x;
-            float fromX = includeLastStep ? previousSunX : currentX;
-            float halfWidth = Mathf.Abs(sun.lossyScale.x) * 0.5f;
-            return target.max.x >= Mathf.Min(fromX, currentX) - halfWidth
-                && target.min.x <= Mathf.Max(fromX, currentX) + halfWidth;
+            Vector3 lightPosition = sun.position;
+            lightPosition.x += SunDirection == SunTravelDirection.LeftToRight ? sunLightLead : -sunLightLead;
+            return gridManager.WorldToCell(lightPosition).x == cell.x;
         }
 
         public void ResetLevel(InputAction.CallbackContext context)

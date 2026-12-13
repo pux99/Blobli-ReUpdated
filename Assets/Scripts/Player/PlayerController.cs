@@ -11,7 +11,6 @@ using System.Collections;
 
 namespace Player
 {
-    [RequireComponent(typeof(SpriteRenderer))]
     public class PlayerController : MonoBehaviour, IUpdatable, IStartable
     {
         [SerializeField] private float speed;
@@ -26,7 +25,6 @@ namespace Player
         private Quaternion _angle;
         private GameManager _gameManager;
         private GridManager _gridManager;
-        private SpriteRenderer _spriteRenderer;
         public PotionRecipes recipes;
         private Inventory _inventory;
         public Inventory Inventory => _inventory;
@@ -36,7 +34,6 @@ namespace Player
         
         private void Awake()
         {
-            _spriteRenderer = GetComponent<SpriteRenderer>();
             _moveAction = InputSystem.actions.FindAction("Move");
             _startingPos = transform.position;
             _customMonoManager = ServiceLocator.Instance.GetService<CustomMonoManager>();
@@ -77,9 +74,8 @@ namespace Player
         {
             if (!isActiveAndEnabled) return;
 
-            Bounds playerBounds = _spriteRenderer.bounds;
-            if (TryDefeat(_gridManager.TileHasLight(_gridManager.WorldToCell(transform.position))
-                || _gameManager.SunTouches(playerBounds))) return;
+            Vector3Int playerTile = _gridManager.PlayerTile();
+            if (TryDefeat(_gridManager.TileHasLight(playerTile) || _gameManager.IsTileInSunlight(playerTile))) return;
 
             if(_isMoving)
             {
@@ -88,9 +84,9 @@ namespace Player
                 bool reachedDestination = Vector3.Distance(nextPosition, destination) < 0.1f;
                 transform.position = reachedDestination ? destination : nextPosition;
 
-                playerBounds.Encapsulate(_spriteRenderer.bounds);
-                if (TryDefeat(_gameManager.SunTouches(playerBounds))) return;
-                if (reachedDestination && CompleteStep()) return;
+                Vector3Int newTile = _gridManager.PlayerTile();
+                if (newTile != playerTile && TryDefeat(_gameManager.IsTileInSunlight(newTile))) return;
+                if (reachedDestination && CompleteStep(newTile)) return;
             }
             if (_isRotating)
             {
@@ -120,13 +116,13 @@ namespace Player
             transform.rotation = _angle;
         }
 
-        private bool CompleteStep()
+        private bool CompleteStep(Vector3Int destinationTile)
         {
             currentPotion.HideIndicator();
             _isMoving = false;
-            PlayFootstep(_gridManager.WorldToCell(transform.position));
+            PlayFootstep(destinationTile);
             _gameManager.Step();
-            return TryDefeat(_gameManager.SunTouches(_spriteRenderer.bounds, includeLastStep: true));
+            return TryDefeat(_gameManager.IsTileInSunlight(destinationTile));
         }
 
         private void PlayFootstep(Vector3Int cell)
@@ -159,7 +155,9 @@ namespace Player
             gemManager.RemoveGem(gem.GameObject);
             gem.GameObject.transform.parent = transform;
             gem.GameObject.SetActive(false);
-            AkSoundEngine.PostEvent("Play_Gem_Pickup", gameObject);
+
+            string pickupEvent = gem.Type == GemType.KeyGem ? "Play_Key_Place" : "Play_Gem_Pickup";
+            AkSoundEngine.PostEvent(pickupEvent, gameObject);
         }
 
         private void UsePotion(SO_ShadowShape indicator)
