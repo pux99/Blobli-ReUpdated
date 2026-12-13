@@ -39,19 +39,24 @@ namespace UI
             {
                 var slot = crating[i];
                 slot.Setup();
-                slot.button.onClick.AddListener(()=>RemoveFromCraft(slot));
+                slot.BindClickResult(() => RemoveFromCraft(slot));
             }
 
             for (var i = 0; i < stored.Length; i++)
             {
                 var slot = stored[i];
                 slot.Setup();
-                slot.button.onClick.AddListener(() => ToCrafting(slot));
+                slot.BindClickResult(() => ToCrafting(slot));
             }
 
-            foreach (var slot in keys) slot.Setup();
+            foreach (var slot in keys)
+            {
+                slot.Setup();
+                slot.BindClickResult(() => false);
+            }
+
             potion.Setup();
-            potion.button.onClick.AddListener(UsePotion);
+            potion.BindClickResult(UsePotion);
         }
         private void UpdatePotion( SO_ShadowShape newPotion)
         {
@@ -74,9 +79,9 @@ namespace UI
             }
         }
         
-        public void RemoveFromCraft(Slot slot) => _gemManager.PlayerInventory.RemoveFromCraft(slot.SlotNumbter);
-        public void ToCrafting(Slot slot) => _gemManager.PlayerInventory.ToCrafting(slot.SlotNumbter);
-        public void UsePotion() => _gemManager.PlayerInventory.ThrowPotion();
+        public bool RemoveFromCraft(Slot slot) => _gemManager.PlayerInventory.RemoveFromCraft(slot.SlotNumbter);
+        public bool ToCrafting(Slot slot) => _gemManager.PlayerInventory.ToCrafting(slot.SlotNumbter);
+        public bool UsePotion() => _gemManager.PlayerInventory.ThrowPotion();
     }
 
     [Serializable]
@@ -99,6 +104,14 @@ namespace UI
             button = gameObject.GetComponent<Button>();
             sptiteGameObject = sptite.gameObject;
             sptiteGameObject.SetActive(false);
+        }
+
+        public void BindClickResult(Func<bool> tryClick)
+        {
+            if (button.TryGetComponent<UIButtonSound>(out var sound))
+                sound.BindClickResult(button, tryClick);
+            else
+                button.onClick.AddListener(() => tryClick());
         }
     }
 }

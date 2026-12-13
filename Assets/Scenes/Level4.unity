@@ -34259,6 +34259,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 11400000, guid: 340a51970035c5946acea5dfb0393ef4, type: 2}
     - target: {fileID: 4146874052836403742, guid: 7e70443867167cf4da46e61930cdbff7, type: 3}
+      propertyPath: sunTravelTurns
+      value: 120
+      objectReference: {fileID: 0}
+    - target: {fileID: 4146874052836403742, guid: 7e70443867167cf4da46e61930cdbff7, type: 3}
       propertyPath: fungiSharedConfig
       value: 
       objectReference: {fileID: 11400000, guid: bbaafcfba3b1160408c89013e892ded6, type: 2}

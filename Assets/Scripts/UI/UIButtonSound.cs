@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -5,10 +6,8 @@ using UnityEngine.UI;
 namespace UI
 {
     /// <summary>
-    /// Plays a Wwise event when the button is clicked or submitted: <see cref="clickEvent"/> when the
-    /// button is interactable, <see cref="disabledClickEvent"/> when it is not.
-    /// Button.onClick does not fire for a non-interactable button, so the sound is driven from the
-    /// pointer/submit events instead, which the EventSystem still sends to a disabled button.
+    /// Plays click feedback based on whether the control or its action accepts the interaction.
+    /// Pointer and submit handlers also receive attempts on non-interactable controls.
     /// </summary>
     [RequireComponent(typeof(Selectable))]
     [DisallowMultipleComponent]
@@ -18,10 +17,17 @@ namespace UI
         [SerializeField] private AK.Wwise.Event disabledClickEvent = new AK.Wwise.Event();
 
         private Selectable _selectable;
+        private bool _usesClickResult;
 
         private void Awake()
         {
             _selectable = GetComponent<Selectable>();
+        }
+
+        public void BindClickResult(Button button, Func<bool> tryClick)
+        {
+            _usesClickResult = true;
+            button.onClick.AddListener(() => PostClickSound(tryClick()));
         }
 
         public void OnPointerClick(PointerEventData eventData)
@@ -38,7 +44,14 @@ namespace UI
 
         private void PlayClick()
         {
-            var sound = _selectable.IsInteractable() ? clickEvent : disabledClickEvent;
+            bool interactable = _selectable.IsInteractable();
+            if (!_usesClickResult || !interactable)
+                PostClickSound(interactable);
+        }
+
+        private void PostClickSound(bool accepted)
+        {
+            var sound = accepted ? clickEvent : disabledClickEvent;
             if (sound != null && sound.IsValid())
                 sound.Post(gameObject);
         }

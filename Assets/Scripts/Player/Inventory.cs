@@ -50,22 +50,27 @@ namespace Player
             }
             return false;
         }
-        public void ToCrafting(int slot)
+        public bool ToCrafting(int slot)
         {
-            if (slot is < 0 or >= 4||_stored[slot]==_crating[0]||_stored[slot]==_crating[1]) return;
-            for (int i = 0; i < _crating.Length; i++)
-            {
-                if (_crating[i] != null || _stored[slot] == null) continue;
-                _crating[i] = _stored[slot];
-                UpdateCrafting?.Invoke(_crating);
-                break;
-            }
+            if (slot < 0 || slot >= _stored.Length) return false;
+
+            Gem gem = _stored[slot];
+            if (gem == null || Array.IndexOf(_crating, gem) >= 0) return false;
+
+            int craftingSlot = Array.IndexOf(_crating, null);
+            if (craftingSlot < 0) return false;
+
+            _crating[craftingSlot] = gem;
+            UpdateCrafting?.Invoke(_crating);
+            return true;
         }
-        public void RemoveFromCraft(int slot)
+        public bool RemoveFromCraft(int slot)
         {
+            bool removed = _crating[slot] != null;
             _crating[slot] = null;
             UpdateCrafting?.Invoke(_crating);
             UpdateCraftingNoList?.Invoke();
+            return removed;
         }
 
         public void RemoveGem(int slot)
@@ -74,10 +79,12 @@ namespace Player
             UpdateStored?.Invoke(_stored);
         }
 
-        public void ThrowPotion()
+        public bool ThrowPotion()
         {
-            if(_potion!=default)
-                usePotion?.Invoke(_potion);
+            if (_potion == default) return false;
+
+            usePotion?.Invoke(_potion);
+            return true;
         }
 
         private void CheckForRecipe(Gem[] gems)
@@ -88,9 +95,7 @@ namespace Player
                 _potion = default;
                 return;
             }
-            var newPotion = recipes.CheckForRecipe(gems[0].Type, gems[1].Type);
-            if (newPotion == default) return;
-            _potion = newPotion;
+            _potion = recipes.CheckForRecipe(gems[0].Type, gems[1].Type);
             UpdatePotion?.Invoke(_potion);
         }
 

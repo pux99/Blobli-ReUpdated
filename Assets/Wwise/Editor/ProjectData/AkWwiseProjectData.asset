@@ -422,7 +422,7 @@ MonoBehaviour:
     ParentPath: SoundBanks\Default Work Unit
     guid: a33d8d7edcdae84fb1d3b2d4c8f09ca4
     GuidInternal: 
-    m_lastTime: -8584044183937235137
+    m_lastTime: -8584044147885072783
     List:
     - name: PlayerBank
       guid: a87018d870ded94ab8640897c9132cc4
@@ -464,7 +464,7 @@ MonoBehaviour:
     ParentPath: Events\Default Work Unit
     guid: 8118fa4a5de1ec41be8253c776b65886
     GuidInternal: 
-    m_lastTime: -8584044183937323717
+    m_lastTime: -8584044147885105996
     List:
     - name: Play_Ambience
       guid: 408afe09174e4f4b9d938c68c06bfa65
