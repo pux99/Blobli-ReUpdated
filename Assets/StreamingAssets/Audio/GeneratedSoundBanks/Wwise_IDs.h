@@ -19,6 +19,7 @@ namespace AK
         static const AkUniqueID PLAY_KEY_PLACE = 2056405891U;
         static const AkUniqueID PLAY_SHADOW_PLACE = 2757316086U;
         static const AkUniqueID PLAY_UI_CLICK = 1749424733U;
+        static const AkUniqueID PLAY_UI_CLICK_DISABLED = 1099396976U;
         static const AkUniqueID PLAY_UI_HOVER = 1339559671U;
         static const AkUniqueID PLAY_WIN = 2955987680U;
     } // namespace EVENTS
