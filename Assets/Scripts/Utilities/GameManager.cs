@@ -44,6 +44,7 @@ namespace Utilities
         private float sunLightLead;
 
         private GridManager gridManager;
+        private float previousSunX;
 
         public event Action OnStepTaken;
         public int TurnsTaken { get; private set; }
@@ -99,17 +100,24 @@ namespace Utilities
             if (sun == null) return;
 
             Vector3 position = sun.position;
+            previousSunX = position.x;
             position.x = Mathf.Lerp(SunStartX, SunEndX, SunProgress);
             sun.position = position;
         }
 
-        public bool IsTileInSunlight(Vector3Int cell)
+        public bool IsTileInSunlight(Vector3Int cell, bool includeLastStep = false)
         {
             if (sun == null || !sun.gameObject.activeInHierarchy || gridManager == null) return false;
 
             Vector3 lightPosition = sun.position;
-            lightPosition.x += SunDirection == SunTravelDirection.LeftToRight ? sunLightLead : -sunLightLead;
-            return gridManager.WorldToCell(lightPosition).x == cell.x;
+            float lead = SunDirection == SunTravelDirection.LeftToRight ? sunLightLead : -sunLightLead;
+            lightPosition.x += lead;
+            int currentColumn = gridManager.WorldToCell(lightPosition).x;
+            if (!includeLastStep || TurnsTaken == 0) return cell.x == currentColumn;
+
+            lightPosition.x = previousSunX + lead;
+            int previousColumn = gridManager.WorldToCell(lightPosition).x;
+            return cell.x >= Mathf.Min(previousColumn, currentColumn) && cell.x <= Mathf.Max(previousColumn, currentColumn);
         }
 
         public void ResetLevel(InputAction.CallbackContext context)

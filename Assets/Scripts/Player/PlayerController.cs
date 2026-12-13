@@ -122,7 +122,7 @@ namespace Player
             _isMoving = false;
             PlayFootstep(destinationTile);
             _gameManager.Step();
-            return TryDefeat(_gameManager.IsTileInSunlight(destinationTile));
+            return TryDefeat(_gameManager.IsTileInSunlight(destinationTile, includeLastStep: true));
         }
 
         private void PlayFootstep(Vector3Int cell)
