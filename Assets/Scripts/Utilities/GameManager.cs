@@ -7,6 +7,7 @@ using Grid;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 using UnityEngine.Serialization;
 using UnityEngine.Tilemaps;
@@ -16,6 +17,12 @@ namespace Utilities
 {
     public class GameManager : MonoBehaviour, IStartable
     {
+        public enum SunTravelDirection
+        {
+            LeftToRight,
+            RightToLeft
+        }
+
         [Header("Enemies generic data")] [SerializeField]
         private EnemySO genericData;
 
@@ -25,8 +32,31 @@ namespace Utilities
         [Header("LightBugs in leve")] [SerializeField]
         private List<LightBugStats> lightBugs;
 
+        [Header("Sun")]
+        [SerializeField] private Transform sun;
+        [SerializeField] private SunTravelDirection sunDirection;
+        [SerializeField, Min(1), Tooltip("Completed player steps to reach the end X.")]
+        private int sunTravelTurns = 12;
+        [SerializeField, FormerlySerializedAs("sunStartX"), Tooltip("Left endpoint of the travel path in world space.")]
+        private float sunLeftX = -4f;
+        [SerializeField, FormerlySerializedAs("sunEndX"), Tooltip("Right endpoint of the travel path in world space.")]
+        private float sunRightX = 4f;
+        [SerializeField, Min(0.1f), Tooltip("Width of the light bar in world units.")]
+        private float sunWidth = 1f;
+
+        private float previousSunX;
+
         public event Action OnStepTaken;
-        private int stepCounter;
+        public int TurnsTaken { get; private set; }
+        public SunTravelDirection SunDirection => sunDirection;
+        public int SunTravelTurns => Mathf.Max(1, sunTravelTurns);
+        public float SunStartX => SunDirection == SunTravelDirection.LeftToRight
+            ? Mathf.Min(sunLeftX, sunRightX)
+            : Mathf.Max(sunLeftX, sunRightX);
+        public float SunEndX => SunDirection == SunTravelDirection.LeftToRight
+            ? Mathf.Max(sunLeftX, sunRightX)
+            : Mathf.Min(sunLeftX, sunRightX);
+        public float SunProgress => Mathf.Clamp01((float)TurnsTaken / SunTravelTurns);
 
         private void Awake()
         {
@@ -38,12 +68,25 @@ namespace Utilities
             
             if (altar.altar != null) altar.Awake(this);
         }
+
+        private void OnEnable()
+        {
+            if (sun != null)
+                RenderPipelineManager.beginCameraRendering += FitSunToCamera;
+        }
+
+        private void OnDisable()
+        {
+            RenderPipelineManager.beginCameraRendering -= FitSunToCamera;
+        }
+
         public void Beginning()
         {
          StartLevel();
         }
         private void StartLevel()
         {
+            UpdateSunPosition();
             if (fungus != null)
             {
                 SetUpFungi();
@@ -55,9 +98,49 @@ namespace Utilities
         }
         public void Step()
         {
-            stepCounter++;
+            TurnsTaken++;
+            UpdateSunPosition();
             OnStepTaken?.Invoke();
         }
+
+        private void UpdateSunPosition()
+        {
+            if (sun == null) return;
+
+            Vector3 position = sun.position;
+            previousSunX = position.x;
+            position.x = Mathf.Lerp(SunStartX, SunEndX, SunProgress);
+            sun.position = position;
+
+            Vector3 scale = sun.localScale;
+            scale.x = Mathf.Max(0.1f, sunWidth);
+            sun.localScale = scale;
+        }
+
+        private void FitSunToCamera(ScriptableRenderContext context, Camera camera)
+        {
+            if (sun == null || !camera.orthographic || !camera.CompareTag("MainCamera")) return;
+
+            Vector3 position = sun.position;
+            position.y = camera.transform.position.y;
+            sun.position = position;
+
+            Vector3 scale = sun.localScale;
+            scale.y = 2f * camera.orthographicSize;
+            sun.localScale = scale;
+        }
+
+        public bool SunTouches(Bounds target, bool includeLastStep = false)
+        {
+            if (sun == null || !sun.gameObject.activeInHierarchy) return false;
+
+            float currentX = sun.position.x;
+            float fromX = includeLastStep ? previousSunX : currentX;
+            float halfWidth = Mathf.Abs(sun.lossyScale.x) * 0.5f;
+            return target.max.x >= Mathf.Min(fromX, currentX) - halfWidth
+                && target.min.x <= Mathf.Max(fromX, currentX) + halfWidth;
+        }
+
         public void ResetLevel(InputAction.CallbackContext context)
         {
             if (context.performed || context.canceled) return;
@@ -83,6 +166,16 @@ namespace Utilities
                     OnStepTaken += fungi.OnStepTaken;
                     spawnedFungi.Add(fungi);
                 }
+            }
+
+            public bool HasFungiAt(Vector3Int cell)
+            {
+                foreach (var fungi in spawnedFungi)
+                {
+                    if (fungi.OccupiesCell(cell)) return true;
+                }
+
+                return false;
             }
             
         #endregion

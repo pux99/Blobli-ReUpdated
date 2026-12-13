@@ -90,7 +90,7 @@ namespace Grid
 
         public bool IsShadowTile(Vector3Int pos)
         {
-            return tileMaps.Light.GetTile(pos) == shadowTile;
+            return shadowTile != null && tileMaps.Light.GetTile(pos) == shadowTile;
         }
 
         public bool TileHasLight(Vector3Int pos)

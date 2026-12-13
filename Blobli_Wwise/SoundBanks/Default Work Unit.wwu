@@ -11,6 +11,18 @@
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>
 				</SoundBank>
+				<SoundBank Name="PlayerBank" ID="{D81870A8-DE70-4AD9-B864-0897C9132CC4}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Play_Shadow_Place" ID="{734F4061-427E-4111-B259-FDD98493A0D7}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Gem_Pickup" ID="{C846D205-5A13-4577-B0E8-57955ACC2A76}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Death" ID="{0A101EAB-EEAF-4636-90EA-6226B52DF3E5}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Win" ID="{E96D4CD7-BE84-46BC-9CAB-57291F23D18F}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Key_Place" ID="{577CBFFD-D204-47D9-B9B2-5812CB9044FE}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Footstep" ID="{398AA259-440D-4A51-9F8E-607A4ACD5312}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundBanks>

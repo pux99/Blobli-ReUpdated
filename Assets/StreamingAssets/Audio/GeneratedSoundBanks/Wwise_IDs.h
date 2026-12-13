@@ -13,8 +13,14 @@ namespace AK
 {
     namespace EVENTS
     {
+        static const AkUniqueID PLAY_DEATH = 1172822028U;
+        static const AkUniqueID PLAY_FOOTSTEP = 1602358412U;
+        static const AkUniqueID PLAY_GEM_PICKUP = 854025974U;
+        static const AkUniqueID PLAY_KEY_PLACE = 2056405891U;
+        static const AkUniqueID PLAY_SHADOW_PLACE = 2757316086U;
         static const AkUniqueID PLAY_UI_CLICK = 1749424733U;
         static const AkUniqueID PLAY_UI_HOVER = 1339559671U;
+        static const AkUniqueID PLAY_WIN = 2955987680U;
     } // namespace EVENTS
 
     namespace STATES
@@ -90,6 +96,7 @@ namespace AK
     namespace BANKS
     {
         static const AkUniqueID INIT = 1355168291U;
+        static const AkUniqueID PLAYERBANK = 1420798232U;
         static const AkUniqueID UIBANK = 4290415453U;
     } // namespace BANKS
 

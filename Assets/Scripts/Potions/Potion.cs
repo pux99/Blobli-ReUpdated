@@ -38,20 +38,20 @@ using Utilities.MonoManager;
             _shadowMap = _gridManager.TileMaps.Shadow;
         }
 
-        public void UsePotion(Vector3 dir)
+        public bool UsePotion(Vector3 dir)
         {
             _playerDir = dir;
             if (ShadowIndicator)
             {
-                SetShadow();
+                bool placedShadow = SetShadow();
                 ShadowIndicator = false;
                 PotionThrown?.Invoke();
+                return placedShadow;
             }
-            else
-            {
-                ShowIndicator();
-                ShadowIndicator = true;
-            }
+
+            ShowIndicator();
+            ShadowIndicator = true;
+            return false;
         }
         public void HideIndicator()
         {
@@ -78,14 +78,21 @@ using Utilities.MonoManager;
             _markedPositions = CalculatePositions(direction);
             DrawIndicator(_markedPositions);
         }
-        private void SetShadow() //Sets shadow on the marker positions
+        private bool SetShadow() //Sets shadow on the marker positions
         {
+            var lightMap = _gridManager.TileMaps.Light;
+            var shadowTile = _gridManager.ShadowTile;
+            bool placedShadow = false;
             foreach (var pos in _markedPositions.Where(pos => _gridManager.CanPlaceShadow(pos)))
             {
-                _gridManager.TileMaps.Light.SetTile(pos, _gridManager.ShadowTile);
+                if (shadowTile != null && lightMap.GetTile(pos) != shadowTile)
+                    placedShadow = true;
+
+                lightMap.SetTile(pos, shadowTile);
             }
 
             ClearIndicator();
+            return placedShadow;
         }
         private void ClearIndicator() //Resets the marked positions
         {

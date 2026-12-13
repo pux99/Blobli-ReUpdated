@@ -422,8 +422,22 @@ MonoBehaviour:
     ParentPath: SoundBanks\Default Work Unit
     guid: a33d8d7edcdae84fb1d3b2d4c8f09ca4
     GuidInternal: 
-    m_lastTime: -8584044990113265147
+    m_lastTime: -8584044312800832346
     List:
+    - name: PlayerBank
+      guid: a87018d870ded94ab8640897c9132cc4
+      id: 1420798232
+      PathAndIcons:
+      - ElementName: SoundBanks
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: a33d8d7edcdae84fb1d3b2d4c8f09ca4
+      - ElementName: PlayerBank
+        ObjectType: 7
+        guid: a87018d870ded94ab8640897c9132cc4
+      Path: SoundBanks\Default Work Unit\PlayerBank
     - name: UIBank
       guid: af37d5dd213d1c419f142e69a3913302
       id: 4290415453
@@ -484,8 +498,8 @@ MonoBehaviour:
         guid: ab1e100aafee364690ea6226b52df3e5
       Path: Events\Default Work Unit\Play_Death
       maxAttenuation: 0
-      maxDuration: -1
-      minDuration: -1
+      maxDuration: 0.33097392
+      minDuration: 0.33097392
     - name: Play_Footstep
       guid: 59a28a390d44514a9f8e607a4acd5312
       id: 1602358412
@@ -501,8 +515,8 @@ MonoBehaviour:
         guid: 59a28a390d44514a9f8e607a4acd5312
       Path: Events\Default Work Unit\Play_Footstep
       maxAttenuation: 0
-      maxDuration: -1
-      minDuration: -1
+      maxDuration: 0.3089796
+      minDuration: 0.05217687
     - name: Play_Gem_Pickup
       guid: 05d246c8135a7745b0e857955acc2a76
       id: 854025974
@@ -518,8 +532,8 @@ MonoBehaviour:
         guid: 05d246c8135a7745b0e857955acc2a76
       Path: Events\Default Work Unit\Play_Gem_Pickup
       maxAttenuation: 0
-      maxDuration: -1
-      minDuration: -1
+      maxDuration: 0.39425403
+      minDuration: 0.2648658
     - name: Play_Key_Place
       guid: fdbf7c5704d2d947b9b25812cb9044fe
       id: 2056405891
@@ -535,8 +549,8 @@ MonoBehaviour:
         guid: fdbf7c5704d2d947b9b25812cb9044fe
       Path: Events\Default Work Unit\Play_Key_Place
       maxAttenuation: 0
-      maxDuration: -1
-      minDuration: -1
+      maxDuration: 0.84
+      minDuration: 0.84
     - name: Play_Shadow_Place
       guid: 61404f737e421141b259fdd98493a0d7
       id: 2757316086
@@ -552,8 +566,8 @@ MonoBehaviour:
         guid: 61404f737e421141b259fdd98493a0d7
       Path: Events\Default Work Unit\Play_Shadow_Place
       maxAttenuation: 0
-      maxDuration: -1
-      minDuration: -1
+      maxDuration: 0.5336541
+      minDuration: 0.5336541
     - name: Play_UI_Click
       guid: cdb15fefe50cd24895d2711019bc760a
       id: 1749424733
@@ -603,8 +617,8 @@ MonoBehaviour:
         guid: d74c6de984bebc469cab57291f23d18f
       Path: Events\Default Work Unit\Play_Win
       maxAttenuation: 0
-      maxDuration: -1
-      minDuration: -1
+      maxDuration: 1.2599211
+      minDuration: 1.2599211
     - name: Set_Recinto_Altar
       guid: 88ab6e4bffae8648a38a373825222984
       id: 988945195
@@ -620,8 +634,8 @@ MonoBehaviour:
         guid: 88ab6e4bffae8648a38a373825222984
       Path: Events\Default Work Unit\Set_Recinto_Altar
       maxAttenuation: 0
-      maxDuration: -1
-      minDuration: -1
+      maxDuration: 0
+      minDuration: 0
     - name: Set_Recinto_Exterior
       guid: 152693c4850b144a97cddb1095d44481
       id: 2332336147
@@ -637,8 +651,8 @@ MonoBehaviour:
         guid: 152693c4850b144a97cddb1095d44481
       Path: Events\Default Work Unit\Set_Recinto_Exterior
       maxAttenuation: 0
-      maxDuration: -1
-      minDuration: -1
+      maxDuration: 0
+      minDuration: 0
     - name: Stop_Ambience
       guid: 03d6c0c9d6b42e48abee607fa8e1a0db
       id: 2477713992
@@ -654,8 +668,8 @@ MonoBehaviour:
         guid: 03d6c0c9d6b42e48abee607fa8e1a0db
       Path: Events\Default Work Unit\Stop_Ambience
       maxAttenuation: 0
-      maxDuration: -1
-      minDuration: -1
+      maxDuration: 0
+      minDuration: 0
   RtpcWwu:
   - PhysicalPath: Game Parameters\Default Work Unit.wwu
     PathAndIcons:
@@ -1126,7 +1140,7 @@ MonoBehaviour:
     m_lastTime: -8584096744208672704
     List: []
   ExpandedFileSystemItemIds: 
-  ExpandedWaapiItemIds: 06000000070000001700000018000000
+  ExpandedWaapiItemIds: 060000000700000017000000180000001d0000001e00000020000000250000003200000033000000
   AutoSyncSelection: 0
   autoPopulateEnabled: 1
   currentDataSource: 0

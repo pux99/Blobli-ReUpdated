@@ -11,6 +11,7 @@ using System.Collections;
 
 namespace Player
 {
+    [RequireComponent(typeof(SpriteRenderer))]
     public class PlayerController : MonoBehaviour, IUpdatable, IStartable
     {
         [SerializeField] private float speed;
@@ -25,6 +26,7 @@ namespace Player
         private Quaternion _angle;
         private GameManager _gameManager;
         private GridManager _gridManager;
+        private SpriteRenderer _spriteRenderer;
         public PotionRecipes recipes;
         private Inventory _inventory;
         public Inventory Inventory => _inventory;
@@ -34,6 +36,7 @@ namespace Player
         
         private void Awake()
         {
+            _spriteRenderer = GetComponent<SpriteRenderer>();
             _moveAction = InputSystem.actions.FindAction("Move");
             _startingPos = transform.position;
             _customMonoManager = ServiceLocator.Instance.GetService<CustomMonoManager>();
@@ -72,12 +75,22 @@ namespace Player
 
         public void Tick(float deltaTime)
         {
-            IsDead();
+            if (!isActiveAndEnabled) return;
+
+            Bounds playerBounds = _spriteRenderer.bounds;
+            if (TryDefeat(_gridManager.TileHasLight(_gridManager.WorldToCell(transform.position))
+                || _gameManager.SunTouches(playerBounds))) return;
+
             if(_isMoving)
             {
-                transform.position = Vector3.MoveTowards(transform.position, _startingPos + _dir, speed * deltaTime);
-                if (Vector3.Distance(transform.position, _startingPos + _dir) < 0.1)
-                    ResetMove();
+                Vector3 destination = _startingPos + _dir;
+                Vector3 nextPosition = Vector3.MoveTowards(transform.position, destination, speed * deltaTime);
+                bool reachedDestination = Vector3.Distance(nextPosition, destination) < 0.1f;
+                transform.position = reachedDestination ? destination : nextPosition;
+
+                playerBounds.Encapsulate(_spriteRenderer.bounds);
+                if (TryDefeat(_gameManager.SunTouches(playerBounds))) return;
+                if (reachedDestination && CompleteStep()) return;
             }
             if (_isRotating)
             {
@@ -107,25 +120,36 @@ namespace Player
             transform.rotation = _angle;
         }
 
-        private void ResetMove()
+        private bool CompleteStep()
         {
             currentPotion.HideIndicator();
             _isMoving = false;
-            transform.position = _startingPos + _dir;
-            AddStep();
+            PlayFootstep(_gridManager.WorldToCell(transform.position));
+            _gameManager.Step();
+            return TryDefeat(_gameManager.SunTouches(_spriteRenderer.bounds, includeLastStep: true));
         }
 
-        private void IsDead()
+        private void PlayFootstep(Vector3Int cell)
         {
-            if (!_gridManager.TileHasLight(_gridManager.WorldToCell(transform.position))) return;
+            string surface = "Ground";
+            if (_gridManager.IsShadowTile(cell))
+                surface = "Shadow";
+            else if (_gameManager.HasFungiAt(cell))
+                surface = "Mushroom";
+
+            AkSoundEngine.SetSwitch("Tile", surface, gameObject);
+            AkSoundEngine.PostEvent("Play_Footstep", gameObject);
+        }
+
+        private bool TryDefeat(bool exposedToLight)
+        {
+            if (!exposedToLight) return false;
+
             gameObject.SetActive(false);
             _gameManager.Defeat();
+            return true;
         }
 
-        void AddStep()
-        {
-            _gameManager.Step();
-        }
         public void TryPickUp()
         {
             GemManager gemManager = ServiceLocator.Instance.GetService<GemManager>();
@@ -135,12 +159,14 @@ namespace Player
             gemManager.RemoveGem(gem.GameObject);
             gem.GameObject.transform.parent = transform;
             gem.GameObject.SetActive(false);
+            AkSoundEngine.PostEvent("Play_Gem_Pickup", gameObject);
         }
 
         private void UsePotion(SO_ShadowShape indicator)
         {
             currentPotion.SetShape(indicator);
-            currentPotion.UsePotion(_lastDir);
+            if (currentPotion.UsePotion(_lastDir))
+                AkSoundEngine.PostEvent("Play_Shadow_Place", gameObject);
         }
     }
 }

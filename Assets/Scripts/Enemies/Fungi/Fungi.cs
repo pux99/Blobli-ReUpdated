@@ -33,6 +33,8 @@ namespace Enemies.Fungi
 
             UpdateState();
         }
+
+        public bool OccupiesCell(Vector3Int cell) => CellPos == cell;
     
         public void OnStepTaken()
         {

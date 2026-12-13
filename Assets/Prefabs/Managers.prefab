@@ -112,6 +112,12 @@ MonoBehaviour:
   genericData: {fileID: 11400000, guid: 571ecc0c1914e6a47afb4e614cb5ff30, type: 2}
   fungus: []
   lightBugs: []
+  sun: {fileID: 0}
+  sunDirection: 0
+  sunTravelTurns: 12
+  sunLeftX: -4
+  sunRightX: 4
+  sunWidth: 1
 --- !u!114 &8763621949283579432
 MonoBehaviour:
   m_ObjectHideFlags: 0
