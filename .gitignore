@@ -93,3 +93,10 @@ AGENTS.md
 /.agents/
 /.codex/
 /Plantilla Codex.zip
+
+# Bancos generados por Wwise (cada uno los genera local; el build los copia solo)
+Assets/StreamingAssets/Audio/GeneratedSoundBanks/Windows/*.bnk
+Assets/StreamingAssets/Audio/GeneratedSoundBanks/Windows/*.txt
+Assets/StreamingAssets/Audio/GeneratedSoundBanks/Windows/*.xml
+Assets/StreamingAssets/Audio/GeneratedSoundBanks/Windows/*.meta
+Blobli_Wwise/GeneratedSoundBanks/

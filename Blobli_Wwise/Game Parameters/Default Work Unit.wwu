@@ -6,15 +6,17 @@
 				<GameParameter Name="SunExposure" ID="{7DDEE1D3-C7E7-4809-B010-6FE3537F4820}">
 					<PropertyList>
 						<Property Name="InitialValue" Type="Real64" Value="0"/>
-						<Property Name="Max" Type="Real64" Value="100"/>
-						<Property Name="Min" Type="Real64" Value="0"/>
 					</PropertyList>
 				</GameParameter>
 				<GameParameter Name="Turns" ID="{BA7E6CEE-B03B-4DBF-9DE9-1896DE94AEBF}">
 					<PropertyList>
 						<Property Name="InitialValue" Type="Real64" Value="0"/>
-						<Property Name="Max" Type="Real64" Value="100"/>
-						<Property Name="Min" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="HoverStep" ID="{3F2A91C4-7B5E-4D08-A126-9C4E07B3D582}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="4"/>
 					</PropertyList>
 				</GameParameter>
 			</ChildrenList>

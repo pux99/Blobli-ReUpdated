@@ -60,6 +60,10 @@
 							<Value>0</Value>
 						</RTPCValue>
 						<RTPCValue>
+							<GameParameterRef Name="HoverStep" ID="{3F2A91C4-7B5E-4D08-A126-9C4E07B3D582}"/>
+							<Value>1.29384572965987E-311</Value>
+						</RTPCValue>
+						<RTPCValue>
 							<GameParameterRef Name="Turns" ID="{BA7E6CEE-B03B-4DBF-9DE9-1896DE94AEBF}"/>
 							<Value>0</Value>
 						</RTPCValue>
@@ -68,8 +72,8 @@
 						<CurrentStateRef Name="Exterior" ID="{D3655061-F23C-46D9-9457-F70BDF20124A}"/>
 					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true">
-						<CurrentSwitchRef Name="Field" ID="{839310B9-E81F-4EBD-A5E2-0671509D63C9}"/>
-						<CurrentSwitchRef Name="Mushroom" ID="{0FFECAA3-DD2F-4AB0-B7E7-7BC9A8FDEE56}"/>
+						<CurrentSwitchRef Name="Altar" ID="{5B3D64CF-1A59-421C-B4D4-BAE04C3630C7}"/>
+						<CurrentSwitchRef Name="Ground" ID="{D1E83381-B886-46CD-B6E9-392C9CB6D214}"/>
 						<CurrentSwitchRef Name="Active" ID="{E6E4D096-7FAD-451D-98F1-AE02F03DEDC1}"/>
 					</CurrentSwitchList>
 				</SoundcasterSession>

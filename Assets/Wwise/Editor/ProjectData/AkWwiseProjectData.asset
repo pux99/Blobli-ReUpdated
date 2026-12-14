@@ -422,7 +422,7 @@ MonoBehaviour:
     ParentPath: SoundBanks\Default Work Unit
     guid: a33d8d7edcdae84fb1d3b2d4c8f09ca4
     GuidInternal: 
-    m_lastTime: -8584044147885072783
+    m_lastTime: -8584043452494775808
     List:
     - name: PlayerBank
       guid: a87018d870ded94ab8640897c9132cc4
@@ -464,7 +464,7 @@ MonoBehaviour:
     ParentPath: Events\Default Work Unit
     guid: 8118fa4a5de1ec41be8253c776b65886
     GuidInternal: 
-    m_lastTime: -8584044147885105996
+    m_lastTime: -8584043452494775808
     List:
     - name: Play_Ambience
       guid: 408afe09174e4f4b9d938c68c06bfa65
@@ -617,8 +617,8 @@ MonoBehaviour:
         guid: 384b211dff7cb841a34184b227ae0ab6
       Path: Events\Default Work Unit\Play_UI_Hover
       maxAttenuation: 0
-      maxDuration: 0.1321424
-      minDuration: 0.1177255
+      maxDuration: 0.12472582
+      minDuration: 0.12472582
     - name: Play_Win
       guid: d74c6de984bebc469cab57291f23d18f
       id: 2955987680
@@ -699,8 +699,22 @@ MonoBehaviour:
     ParentPath: Game Parameters\Default Work Unit
     guid: fcbbdf2aa85f924cb8b3b19989225ed7
     GuidInternal: 
-    m_lastTime: -8584045121888851418
+    m_lastTime: -8584043374214775808
     List:
+    - name: HoverStep
+      guid: c4912a3f5e7b084da1269c4e07b3d582
+      id: 537022623
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: fcbbdf2aa85f924cb8b3b19989225ed7
+      - ElementName: HoverStep
+        ObjectType: 13
+        guid: c4912a3f5e7b084da1269c4e07b3d582
+      Path: Game Parameters\Default Work Unit\HoverStep
     - name: SunExposure
       guid: d3e1de7de7c70948b0106fe3537f4820
       id: 2144980322
@@ -1157,8 +1171,8 @@ MonoBehaviour:
     m_lastTime: -8584093513206143201
     List: []
   ExpandedFileSystemItemIds: 
-  ExpandedWaapiItemIds: 060000000700000017000000180000001d0000001e00000020000000250000003200000033000000
-  AutoSyncSelection: 0
+  ExpandedWaapiItemIds: 010000000500000006000000070000001700000018000000190000001d0000001e000000200000002500000027000000280000002c00000032000000330000009100000092000000
+  AutoSyncSelection: 1
   autoPopulateEnabled: 1
   currentDataSource: 0
   CurrentPluginConfig: 
