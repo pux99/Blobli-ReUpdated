@@ -117,7 +117,7 @@ MonoBehaviour:
   lightBugs: []
   sun: {fileID: 0}
   sunDirection: 0
-  sunTravelTurns: 12
+  sunTravelTurns: 120
   sunLeftX: -4
   sunRightX: 4
   sunLightLead: 0

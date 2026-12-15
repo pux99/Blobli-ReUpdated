@@ -24399,12 +24399,6 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 19
     m_Data: {fileID: 1628668604, guid: 594d6bb906396684288956ebaddade9e, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 1470159284}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 364904310}
   m_TileMatrixArray:
   - serializedVersion: 2
     m_RefCount: 320
@@ -24772,7 +24766,7 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: 340a51970035c5946acea5dfb0393ef4, type: 2}
     - target: {fileID: 4146874052836403742, guid: 7e70443867167cf4da46e61930cdbff7, type: 3}
       propertyPath: sunTravelTurns
-      value: 70
+      value: 120
       objectReference: {fileID: 0}
     - target: {fileID: 4146874052836403742, guid: 7e70443867167cf4da46e61930cdbff7, type: 3}
       propertyPath: fungiSharedConfig
