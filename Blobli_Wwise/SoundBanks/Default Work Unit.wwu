@@ -28,6 +28,14 @@
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>
 				</SoundBank>
+				<SoundBank Name="MusicBank" ID="{3E7A1D64-9B28-4F05-A63C-18D7025E4B9A}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Play_Music_Menu" ID="{1A4C7E52-3D98-4B0F-85C6-2E71B9D34A80}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_Music_Menu" ID="{D5E8A317-69B4-4C2D-A07F-3B81E4C9502F}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundBanks>

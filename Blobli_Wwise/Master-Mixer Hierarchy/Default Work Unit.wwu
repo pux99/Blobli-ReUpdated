@@ -43,6 +43,12 @@
 							</StateInfo>
 						</Bus>
 						<Bus Name="Bus_UI" ID="{EA2E2CAF-1751-48E4-A2F1-9E7C0BA29845}"/>
+						<Bus Name="Bus_Music" ID="{B7E41C09-5A3D-4F62-8E10-C4D9A2F6B583}">
+							<Comment>Musica. Cuelga del Master y NO de Bus_SFX: la musica no ocurre dentro del mundo, asi que el State Recinto no debe filtrarla al entrar al Altar.</Comment>
+							<PropertyList>
+								<Property Name="Volume" Type="Real64" Value="-12"/>
+							</PropertyList>
+						</Bus>
 						<AuxBus Name="Aux_Altar" ID="{9193A0B3-886C-458C-B959-9265F1534F9A}">
 							<StateInfo>
 								<StateGroupList>

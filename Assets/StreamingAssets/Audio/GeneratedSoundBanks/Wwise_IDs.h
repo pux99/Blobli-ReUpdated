@@ -18,6 +18,7 @@ namespace AK
         static const AkUniqueID PLAY_FOOTSTEP = 1602358412U;
         static const AkUniqueID PLAY_GEM_PICKUP = 854025974U;
         static const AkUniqueID PLAY_KEY_PLACE = 2056405891U;
+        static const AkUniqueID PLAY_MUSIC_MENU = 1699343283U;
         static const AkUniqueID PLAY_SHADOW_PLACE = 2757316086U;
         static const AkUniqueID PLAY_UI_CLICK = 1749424733U;
         static const AkUniqueID PLAY_UI_CLICK_DISABLED = 1099396976U;
@@ -26,6 +27,7 @@ namespace AK
         static const AkUniqueID SET_RECINTO_ALTAR = 988945195U;
         static const AkUniqueID SET_RECINTO_EXTERIOR = 2332336147U;
         static const AkUniqueID STOP_AMBIENCE = 2477713992U;
+        static const AkUniqueID STOP_MUSIC_MENU = 106912753U;
     } // namespace EVENTS
 
     namespace STATES
@@ -102,6 +104,7 @@ namespace AK
     namespace BANKS
     {
         static const AkUniqueID INIT = 1355168291U;
+        static const AkUniqueID MUSICBANK = 3017428748U;
         static const AkUniqueID PLAYERBANK = 1420798232U;
         static const AkUniqueID UIBANK = 4290415453U;
     } // namespace BANKS
@@ -109,6 +112,7 @@ namespace AK
     namespace BUSSES
     {
         static const AkUniqueID BUS_AMB = 17439960U;
+        static const AkUniqueID BUS_MUSIC = 1162281553U;
         static const AkUniqueID BUS_PLAYER = 2597388375U;
         static const AkUniqueID BUS_SFX = 3895923845U;
         static const AkUniqueID BUS_UI = 1746463750U;

@@ -303,7 +303,7 @@ MonoBehaviour:
     ParentPath: Master-Mixer Hierarchy\Default Work Unit
     guid: 2452a61eaf1afb4f8bf4eb5c837966ba
     GuidInternal: 
-    m_lastTime: -8584043120174775808
+    m_lastTime: -8584043071894775808
     List:
     - name: Aux_Altar
       guid: b3a093916c888c45b9599265f1534f9a
@@ -342,6 +342,23 @@ MonoBehaviour:
         ObjectType: 2
         guid: bdfb3a0a5a10434faab169d28736a5c9
       Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Bus_SFX\Bus_AMB
+    - name: Bus_Music
+      guid: 091ce4b73d5a624f8e10c4d9a2f6b583
+      id: 1162281553
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 2452a61eaf1afb4f8bf4eb5c837966ba
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: Bus_Music
+        ObjectType: 2
+        guid: 091ce4b73d5a624f8e10c4d9a2f6b583
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Bus_Music
     - name: Bus_Player
       guid: 5f0148c4a61b394390e499ece8c48126
       id: 2597388375
@@ -422,8 +439,22 @@ MonoBehaviour:
     ParentPath: SoundBanks\Default Work Unit
     guid: a33d8d7edcdae84fb1d3b2d4c8f09ca4
     GuidInternal: 
-    m_lastTime: -8584043104474775808
+    m_lastTime: -8584043071274775808
     List:
+    - name: MusicBank
+      guid: 641d7a3e289b054fa63c18d7025e4b9a
+      id: 3017428748
+      PathAndIcons:
+      - ElementName: SoundBanks
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: a33d8d7edcdae84fb1d3b2d4c8f09ca4
+      - ElementName: MusicBank
+        ObjectType: 7
+        guid: 641d7a3e289b054fa63c18d7025e4b9a
+      Path: SoundBanks\Default Work Unit\MusicBank
     - name: PlayerBank
       guid: a87018d870ded94ab8640897c9132cc4
       id: 1420798232
@@ -464,7 +495,7 @@ MonoBehaviour:
     ParentPath: Events\Default Work Unit
     guid: 8118fa4a5de1ec41be8253c776b65886
     GuidInternal: 
-    m_lastTime: -8584043452494775808
+    m_lastTime: -8584043071274775808
     List:
     - name: Play_Ambience
       guid: 408afe09174e4f4b9d938c68c06bfa65
@@ -551,6 +582,23 @@ MonoBehaviour:
       maxAttenuation: 0
       maxDuration: 0.84
       minDuration: 0.84
+    - name: Play_Music_Menu
+      guid: 527e4c1a983d0f4b85c62e71b9d34a80
+      id: 1699343283
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Play_Music_Menu
+        ObjectType: 3
+        guid: 527e4c1a983d0f4b85c62e71b9d34a80
+      Path: Events\Default Work Unit\Play_Music_Menu
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Play_Shadow_Place
       guid: 61404f737e421141b259fdd98493a0d7
       id: 2757316086
@@ -684,6 +732,23 @@ MonoBehaviour:
         ObjectType: 3
         guid: 03d6c0c9d6b42e48abee607fa8e1a0db
       Path: Events\Default Work Unit\Stop_Ambience
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Stop_Music_Menu
+      guid: 17a3e8d5b4692d4ca07f3b81e4c9502f
+      id: 106912753
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 8118fa4a5de1ec41be8253c776b65886
+      - ElementName: Stop_Music_Menu
+        ObjectType: 3
+        guid: 17a3e8d5b4692d4ca07f3b81e4c9502f
+      Path: Events\Default Work Unit\Stop_Music_Menu
       maxAttenuation: 0
       maxDuration: 0
       minDuration: 0
@@ -1171,7 +1236,7 @@ MonoBehaviour:
     m_lastTime: -8584093513206143201
     List: []
   ExpandedFileSystemItemIds: 
-  ExpandedWaapiItemIds: 01000000050000000600000007000000100000001100000015000000160000001700000018000000190000001d0000001e000000200000002500000027000000280000002c00000032000000330000009100000092000000
+  ExpandedWaapiItemIds: 01000000050000000600000007000000100000001100000015000000160000001700000018000000190000001a0000001b0000001d0000001e000000200000002500000027000000280000002c0000003200000033000000910000009200000021700000
   AutoSyncSelection: 1
   autoPopulateEnabled: 1
   currentDataSource: 0

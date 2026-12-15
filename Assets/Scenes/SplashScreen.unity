@@ -504,8 +504,41 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 447019548, guid: abbe9ec58dee4a8f81b126edfb569234, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 552102005}
   m_SourcePrefab: {fileID: 100100000, guid: abbe9ec58dee4a8f81b126edfb569234, type: 3}
+--- !u!1 &552102004 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 447019548, guid: abbe9ec58dee4a8f81b126edfb569234, type: 3}
+  m_PrefabInstance: {fileID: 552102003}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &552102005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 552102004}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a632baaa6dc3a9c4e9a8756bb86c99dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkBank
+  triggerList: f7e1664c
+  useOtherObject: 0
+  data:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 9aef1c4046336114490a31b20006e1ea, type: 2}
+  decodeBank: 0
+  overrideLoadSetting: 0
+  loadAsynchronous: 0
+  saveDecodedBank: 0
+  unloadTriggerList: 958ca0ea
+  bankNameInternal: 
+  valueGuidInternal: 
 --- !u!114 &605419178 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8763621949283579432, guid: 7e70443867167cf4da46e61930cdbff7, type: 3}
@@ -1778,9 +1811,13 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4146874052836403742, guid: 7e70443867167cf4da46e61930cdbff7, type: 3}
+      propertyPath: stopAmbience.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: b730a4a8cbc9875408d236a41a47212a, type: 2}
+    - target: {fileID: 4146874052836403742, guid: 7e70443867167cf4da46e61930cdbff7, type: 3}
       propertyPath: startAmbience.WwiseObjectReference
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 11400000, guid: ade2ce57b987cb04cb895ccefc676e20, type: 2}
     - target: {fileID: 4438159944819518287, guid: 7e70443867167cf4da46e61930cdbff7, type: 3}
       propertyPath: isStaticObject
       value: 1
