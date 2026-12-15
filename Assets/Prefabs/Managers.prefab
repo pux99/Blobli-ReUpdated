@@ -137,7 +137,7 @@ MonoBehaviour:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: 82a6e73d737684d40b88900eee065411, type: 2}
-  maxExposureDistance: 8
+  maxExposureDistance: 16
   gemManager:
     gemSpritePair: {fileID: 0}
     gemPrefab: {fileID: 0}
