@@ -17,10 +17,10 @@ namespace UI
         [SerializeField] private AK.Wwise.Event hoverEvent = new AK.Wwise.Event();
 
         [Tooltip("Number of notes before the scale starts over. Must match the last point of the HoverStep curve in Wwise.")]
-        [SerializeField] private int steps = 8;
+        [SerializeField] private int steps = 5;
 
         [Tooltip("Prints every hover to the Console. Turn off once the scale is confirmed.")]
-        [SerializeField] private bool logToConsole = true;
+        [SerializeField] private bool logToConsole = false;
 
         // Shared by every control so the scale keeps climbing across buttons.
         private static int _step;
