@@ -12,10 +12,8 @@
 					<ChildrenList>
 						<Bus Name="Bus_SFX" ID="{E5A4CC82-BDB3-4102-8A36-1822B0E5D416}">
 							<ChildrenList>
-								<Bus Name="Bus_Player" ID="{C448015F-1BA6-4339-90E4-99ECE8C48126}">
-								</Bus>
-								<Bus Name="Bus_AMB" ID="{0A3AFBBD-105A-4F43-AAB1-69D28736A5C9}">
-								</Bus>
+								<Bus Name="Bus_Player" ID="{C448015F-1BA6-4339-90E4-99ECE8C48126}"/>
+								<Bus Name="Bus_AMB" ID="{0A3AFBBD-105A-4F43-AAB1-69D28736A5C9}"/>
 							</ChildrenList>
 							<StateInfo>
 								<StateGroupList>
@@ -25,8 +23,16 @@
 								</StateGroupList>
 								<CustomStateList>
 									<CustomState>
+										<StateRef Name="Exterior" ID="{D3655061-F23C-46D9-9457-F70BDF20124A}"/>
+										<CustomState Name="" ID="{1EC9E586-9283-45FA-995F-159D3D35CF6E}" ShortID="830966917"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{9C1116A1-62BC-4B31-9A32-134A25A98012}"/>
+										<CustomState Name="" ID="{8CB6B60B-DCEC-4C47-8433-EFBB90C8F224}" ShortID="616784858"/>
+									</CustomState>
+									<CustomState>
 										<StateRef Name="Altar" ID="{7EF10EDA-3142-4C37-BA92-0DEE88F11F94}"/>
-										<CustomState Name="Custom State" ID="{DD834148-FCB2-4EEF-8BB3-BBCB368DC562}">
+										<CustomState Name="Custom State" ID="{DD834148-FCB2-4EEF-8BB3-BBCB368DC562}" ShortID="665808651">
 											<PropertyList>
 												<Property Name="Lowpass" Type="int16" Value="10"/>
 												<Property Name="Volume" Type="Real64" Value="-1"/>
@@ -36,10 +42,8 @@
 								</CustomStateList>
 							</StateInfo>
 						</Bus>
-						<Bus Name="Bus_UI" ID="{EA2E2CAF-1751-48E4-A2F1-9E7C0BA29845}">
-						</Bus>
+						<Bus Name="Bus_UI" ID="{EA2E2CAF-1751-48E4-A2F1-9E7C0BA29845}"/>
 						<AuxBus Name="Aux_Altar" ID="{9193A0B3-886C-458C-B959-9265F1534F9A}">
-							<Comment>Camino humedo del Altar. El State Recinto sube el retorno de -96 a 0 dB. DryLevel -96 porque aca solo vuelve la senal mojada: la seca llega por Bus_SFX.</Comment>
 							<StateInfo>
 								<StateGroupList>
 									<StateGroupInfo>
@@ -48,16 +52,16 @@
 								</StateGroupList>
 								<CustomStateList>
 									<CustomState>
-										<StateRef Name="None" ID="{9C1116A1-62BC-4B31-9A32-134A25A98012}"/>
-										<CustomState Name="Custom State" ID="{F3E81C1F-CD8C-467D-89A3-B14C8BC9ECB4}">
+										<StateRef Name="Exterior" ID="{D3655061-F23C-46D9-9457-F70BDF20124A}"/>
+										<CustomState Name="Custom State" ID="{F868ADA9-DF49-4903-B675-971F6238AE31}" ShortID="756146937">
 											<PropertyList>
 												<Property Name="Volume" Type="Real64" Value="-96"/>
 											</PropertyList>
 										</CustomState>
 									</CustomState>
 									<CustomState>
-										<StateRef Name="Exterior" ID="{D3655061-F23C-46D9-9457-F70BDF20124A}"/>
-										<CustomState Name="Custom State" ID="{F868ADA9-DF49-4903-B675-971F6238AE31}">
+										<StateRef Name="None" ID="{9C1116A1-62BC-4B31-9A32-134A25A98012}"/>
+										<CustomState Name="Custom State" ID="{F3E81C1F-CD8C-467D-89A3-B14C8BC9ECB4}" ShortID="248969878">
 											<PropertyList>
 												<Property Name="Volume" Type="Real64" Value="-96"/>
 											</PropertyList>
@@ -65,11 +69,7 @@
 									</CustomState>
 									<CustomState>
 										<StateRef Name="Altar" ID="{7EF10EDA-3142-4C37-BA92-0DEE88F11F94}"/>
-										<CustomState Name="Custom State" ID="{E5F6CBA1-951C-441C-A94E-85D8992F0BAF}">
-											<PropertyList>
-												<Property Name="Volume" Type="Real64" Value="0"/>
-											</PropertyList>
-										</CustomState>
+										<CustomState Name="Custom State" ID="{E5F6CBA1-951C-441C-A94E-85D8992F0BAF}" ShortID="584106002"/>
 									</CustomState>
 								</CustomStateList>
 							</StateInfo>
@@ -77,12 +77,28 @@
 								<ObjectList Name="Effects">
 									<Reference>
 										<Local>
-											<EffectSlot Name="" ID="{891AA6C9-29E1-4B2A-8387-E224570C0B56}">
+											<EffectSlot Name="" ID="{891AA6C9-29E1-4B2A-8387-E224570C0B56}" ShortID="1013552275">
 												<ReferenceList>
 													<Reference Name="Effect" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
 														<ObjectRef Name="Reverb_Altar" ID="{A072661A-606A-4EAE-99AE-194367A4A6BF}" WorkUnitID="{44D6B3CC-7EAC-4413-9C56-54F3C0741B3F}"/>
 													</Reference>
 												</ReferenceList>
+												<StateInfo>
+													<CustomStateList>
+														<CustomState>
+															<StateRef Name="Exterior" ID="{D3655061-F23C-46D9-9457-F70BDF20124A}"/>
+															<CustomState Name="" ID="{BC62EB9B-AADE-44B6-B45E-631B5EFE3CED}" ShortID="459240181"/>
+														</CustomState>
+														<CustomState>
+															<StateRef Name="None" ID="{9C1116A1-62BC-4B31-9A32-134A25A98012}"/>
+															<CustomState Name="" ID="{0E7FBC4E-E5A6-4D24-9705-7C0FB8B9E73C}" ShortID="757851243"/>
+														</CustomState>
+														<CustomState>
+															<StateRef Name="Altar" ID="{7EF10EDA-3142-4C37-BA92-0DEE88F11F94}"/>
+															<CustomState Name="" ID="{CE4E0ED6-28EF-47E3-BB18-3985B183E68D}" ShortID="382946016"/>
+														</CustomState>
+													</CustomStateList>
+												</StateInfo>
 											</EffectSlot>
 										</Local>
 									</Reference>
@@ -90,6 +106,28 @@
 							</ObjectLists>
 						</AuxBus>
 					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{DECFBB4E-DDDE-49F9-8814-36CF5198CE71}" ShortID="375727427">
+										<ReferenceList>
+											<Reference Name="Effect">
+												<Custom>
+													<Effect Name="Peak Limiter (Custom)" ID="{0CC48280-C1D3-4240-A957-1F8D3EBC8D1C}" ShortID="28335329" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+														<PropertyList>
+															<Property Name="Ratio" Type="Real32" Value="50"/>
+															<Property Name="Threshold" Type="Real32" Value="-1"/>
+														</PropertyList>
+													</Effect>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>

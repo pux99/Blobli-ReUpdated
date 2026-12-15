@@ -785,8 +785,7 @@ GameObject:
   - component: {fileID: 2995425436729612445}
   - component: {fileID: 551004006}
   - component: {fileID: 551004005}
-  - component: {fileID: 552101011}
-  - component: {fileID: 552101012}
+  - component: {fileID: 8585055484190250547}
   m_Layer: 5
   m_Name: MainMenu
   m_TagString: Untagged
@@ -961,7 +960,7 @@ MonoBehaviour:
   eventIdInternal: 0
   valueGuidInternal: 
   m_callbackDataInternal: {fileID: 0}
---- !u!114 &552101011
+--- !u!114 &8585055484190250547
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -970,56 +969,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 3130952339548691664}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e2f721dc564c3d34382f143cf3b304be, type: 3}
+  m_Script: {fileID: 11500000, guid: 455614761504a734aa92061d4411a06f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkEvent
-  triggerList: 
-  useOtherObject: 0
-  actionOnEventType: 0
-  curveInterpolation: 4
-  enableActionOnEvent: 0
-  data:
+  m_EditorClassIdentifier: Assembly-CSharp::UI.UIHoverScale
+  hoverEvent:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: d6db3c6af0779214b95cbdc1609300ab, type: 2}
-  useCallbacks: 0
-  stopSoundOnDestroy: 0
-  Callbacks: []
-  playingId: 0
-  soundEmitterObject: {fileID: 0}
-  transitionDuration: 0
-  eventIdInternal: 0
-  valueGuidInternal: 
-  m_callbackDataInternal: {fileID: 0}
---- !u!114 &552101012
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3130952339548691664}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d0b148fe25e99eb48b9724523833bab1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventTrigger
-  m_Delegates:
-  - eventID: 0
-    callback:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 552101011}
-          m_TargetAssemblyTypeName: AkEvent, AK.Wwise.Unity.MonoBehaviour
-          m_MethodName: HandleEvent
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 3130952339548691664}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
+  steps: 5
+  logToConsole: 0
 --- !u!1 &3545509971026805624
 GameObject:
   m_ObjectHideFlags: 0
@@ -1034,8 +992,7 @@ GameObject:
   - component: {fileID: 674481300772038888}
   - component: {fileID: 551004002}
   - component: {fileID: 551004001}
-  - component: {fileID: 552101013}
-  - component: {fileID: 552101014}
+  - component: {fileID: 2140026783207482413}
   m_Layer: 5
   m_Name: Resume
   m_TagString: Untagged
@@ -1210,7 +1167,7 @@ MonoBehaviour:
   eventIdInternal: 0
   valueGuidInternal: 
   m_callbackDataInternal: {fileID: 0}
---- !u!114 &552101013
+--- !u!114 &2140026783207482413
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1219,56 +1176,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 3545509971026805624}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e2f721dc564c3d34382f143cf3b304be, type: 3}
+  m_Script: {fileID: 11500000, guid: 455614761504a734aa92061d4411a06f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkEvent
-  triggerList: 
-  useOtherObject: 0
-  actionOnEventType: 0
-  curveInterpolation: 4
-  enableActionOnEvent: 0
-  data:
+  m_EditorClassIdentifier: Assembly-CSharp::UI.UIHoverScale
+  hoverEvent:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: d6db3c6af0779214b95cbdc1609300ab, type: 2}
-  useCallbacks: 0
-  stopSoundOnDestroy: 0
-  Callbacks: []
-  playingId: 0
-  soundEmitterObject: {fileID: 0}
-  transitionDuration: 0
-  eventIdInternal: 0
-  valueGuidInternal: 
-  m_callbackDataInternal: {fileID: 0}
---- !u!114 &552101014
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3545509971026805624}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d0b148fe25e99eb48b9724523833bab1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventTrigger
-  m_Delegates:
-  - eventID: 0
-    callback:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 552101013}
-          m_TargetAssemblyTypeName: AkEvent, AK.Wwise.Unity.MonoBehaviour
-          m_MethodName: HandleEvent
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 3545509971026805624}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
+  steps: 5
+  logToConsole: 0
 --- !u!1 &4323858705765371771
 GameObject:
   m_ObjectHideFlags: 0
@@ -1600,8 +1516,7 @@ GameObject:
   - component: {fileID: 6165470707242815012}
   - component: {fileID: 551004004}
   - component: {fileID: 551004003}
-  - component: {fileID: 552101015}
-  - component: {fileID: 552101016}
+  - component: {fileID: 9218419613130873070}
   m_Layer: 5
   m_Name: Reset
   m_TagString: Untagged
@@ -1776,7 +1691,7 @@ MonoBehaviour:
   eventIdInternal: 0
   valueGuidInternal: 
   m_callbackDataInternal: {fileID: 0}
---- !u!114 &552101015
+--- !u!114 &9218419613130873070
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1785,56 +1700,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 8372239331110881038}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e2f721dc564c3d34382f143cf3b304be, type: 3}
+  m_Script: {fileID: 11500000, guid: 455614761504a734aa92061d4411a06f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkEvent
-  triggerList: 
-  useOtherObject: 0
-  actionOnEventType: 0
-  curveInterpolation: 4
-  enableActionOnEvent: 0
-  data:
+  m_EditorClassIdentifier: Assembly-CSharp::UI.UIHoverScale
+  hoverEvent:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: d6db3c6af0779214b95cbdc1609300ab, type: 2}
-  useCallbacks: 0
-  stopSoundOnDestroy: 0
-  Callbacks: []
-  playingId: 0
-  soundEmitterObject: {fileID: 0}
-  transitionDuration: 0
-  eventIdInternal: 0
-  valueGuidInternal: 
-  m_callbackDataInternal: {fileID: 0}
---- !u!114 &552101016
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8372239331110881038}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d0b148fe25e99eb48b9724523833bab1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventTrigger
-  m_Delegates:
-  - eventID: 0
-    callback:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 552101015}
-          m_TargetAssemblyTypeName: AkEvent, AK.Wwise.Unity.MonoBehaviour
-          m_MethodName: HandleEvent
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 8372239331110881038}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
+  steps: 5
+  logToConsole: 0
 --- !u!1001 &2160877090022951332
 PrefabInstance:
   m_ObjectHideFlags: 0
