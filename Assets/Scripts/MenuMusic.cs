@@ -7,6 +7,7 @@ public class MenuMusic : MonoBehaviour
 
     [SerializeField] private AK.Wwise.Event menuAmbience;
     [SerializeField] private string[] menuScenes; // scenes where it keeps playing
+    [SerializeField, Min(0f)] private float fadeOutSeconds = 1.5f;
 
     private void Awake()
     {
@@ -31,9 +32,12 @@ public class MenuMusic : MonoBehaviour
     {
         if (System.Array.IndexOf(menuScenes, scene.name) >= 0) return;
 
-        menuAmbience.Stop(gameObject);
+        SceneManager.sceneLoaded -= OnSceneLoaded;
         _instance = null;
-        Destroy(gameObject);
+
+        int fadeMs = Mathf.RoundToInt(fadeOutSeconds * 1000f);
+        menuAmbience.Stop(gameObject, fadeMs);
+        Destroy(gameObject, fadeOutSeconds);
     }
 
     private void OnDestroy()

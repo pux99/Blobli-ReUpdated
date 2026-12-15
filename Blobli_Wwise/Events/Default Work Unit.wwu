@@ -203,9 +203,9 @@
 				<Event Name="Play_Music_Menu" ID="{1A4C7E52-3D98-4B0F-85C6-2E71B9D34A80}">
 					<Comment>Arranca la musica de menu. El contenedor loopea solo, asi que un unico Play alcanza para todos los menus.</Comment>
 					<ChildrenList>
-						<Action Name="" ID="{8B3F60D1-74E2-4A59-B8C3-05A2F7E16D94}">
+						<Action Name="" ID="{8B3F60D1-74E2-4A59-B8C3-05A2F7E16D94}" ShortID="922082010">
 							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="1"/>
+								<Property Name="FadeTime" Type="Real64" Value="1.5"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
@@ -218,7 +218,7 @@
 				<Event Name="Stop_Music_Menu" ID="{D5E8A317-69B4-4C2D-A07F-3B81E4C9502F}">
 					<Comment>Corta la musica de menu con un fade de 1 s, para que la entrada al nivel no sea un corte seco.</Comment>
 					<ChildrenList>
-						<Action Name="" ID="{F29D4B86-15A0-47E3-9C68-7D30A5E2B1C7}">
+						<Action Name="" ID="{F29D4B86-15A0-47E3-9C68-7D30A5E2B1C7}" ShortID="130026694">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="2"/>
 								<Property Name="FadeTime" Type="Real64" Value="1"/>
