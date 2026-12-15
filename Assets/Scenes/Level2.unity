@@ -23946,6 +23946,10 @@ PrefabInstance:
       propertyPath: fungus.Array.data[4].fungiGameObject
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 4438159944819518287, guid: 7e70443867167cf4da46e61930cdbff7, type: 3}
+      propertyPath: isStaticObject
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4448975927613789647, guid: 7e70443867167cf4da46e61930cdbff7, type: 3}
       propertyPath: m_Name
       value: Managers

@@ -13,7 +13,7 @@ namespace Grid
 {
     public class GridManager : MonoBehaviour,IStartable
     {
-        [SerializeField] private Transform player;
+        [SerializeField] public Transform player;
         [SerializeField] public UnityEngine.Grid grid;
 
         [Header("Tiles")]

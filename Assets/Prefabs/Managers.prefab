@@ -73,6 +73,9 @@ GameObject:
   - component: {fileID: 3533339610291243324}
   - component: {fileID: 4146874052836403742}
   - component: {fileID: 8763621949283579432}
+  - component: {fileID: 4438159944819518287}
+  - component: {fileID: 2190648503124308517}
+  - component: {fileID: 4228293723464303800}
   m_Layer: 0
   m_Name: Managers
   m_TagString: Untagged
@@ -118,6 +121,41 @@ MonoBehaviour:
   sunLeftX: -4
   sunRightX: 4
   sunLightLead: 0
+  startAmbience:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 70b7145179479e548addf5c01abcfe9f, type: 2}
+  stopAmbience:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 4963d2b1d41c95a4db105aa12ef00f1a, type: 2}
+  turnsRtpc:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: d094326db910f9540bda8e226cdb494e, type: 2}
+  sunExposureRtpc:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 82a6e73d737684d40b88900eee065411, type: 2}
+  maxExposureDistance: 8
+  gemManager:
+    gemSpritePair: {fileID: 0}
+    gemPrefab: {fileID: 0}
+    gemContainer: {fileID: 0}
+  altar:
+    interactionRange: 1
+    interactionKey: 102
+    playerController: {fileID: 0}
+    altar: {fileID: 0}
+    setRecintoAltar:
+      idInternal: 0
+      valueGuidInternal: 
+      WwiseObjectReference: {fileID: 11400000, guid: 11d30cb006d928f4b995c25a5a458a19, type: 2}
+    setRecintoExterior:
+      idInternal: 0
+      valueGuidInternal: 
+      WwiseObjectReference: {fileID: 11400000, guid: 912196f47ceefcc44b7f298b4f45abbf, type: 2}
+    audioRange: 3
 --- !u!114 &8763621949283579432
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -130,3 +168,81 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d80e464ae0ff2d9449b00b2d8cbd92cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &4438159944819518287
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4448975927613789647}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6f319db7b6ef424b8ad925f2dd48db1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkGameObj
+  m_listeners:
+    initialListenerList: []
+    useDefaultListeners: 1
+  isEnvironmentAware: 1
+  isStaticObject: 0
+  m_positionOffsetData:
+    KeepMe: 0
+    positionOffset: {x: 0, y: 0, z: 0}
+  scalingFactor: 1
+  m_posOffsetData: {fileID: 0}
+  listenerMask: 1
+--- !u!114 &2190648503124308517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4448975927613789647}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2f721dc564c3d34382f143cf3b304be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkEvent
+  triggerList: 
+  useOtherObject: 0
+  actionOnEventType: 0
+  curveInterpolation: 4
+  enableActionOnEvent: 0
+  data:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 70b7145179479e548addf5c01abcfe9f, type: 2}
+  useCallbacks: 0
+  stopSoundOnDestroy: 1
+  Callbacks: []
+  playingId: 0
+  soundEmitterObject: {fileID: 0}
+  transitionDuration: 0
+  eventIdInternal: 0
+  valueGuidInternal: 
+  m_callbackDataInternal: {fileID: 0}
+--- !u!114 &4228293723464303800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4448975927613789647}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a632baaa6dc3a9c4e9a8756bb86c99dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkBank
+  triggerList: ae8d9d44f7e1664c
+  useOtherObject: 0
+  data:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: fbed92ded31f8c343bd0082b222726f3, type: 2}
+  decodeBank: 0
+  overrideLoadSetting: 0
+  loadAsynchronous: 0
+  saveDecodedBank: 0
+  unloadTriggerList: 958ca0ea
+  bankNameInternal: 
+  valueGuidInternal: 

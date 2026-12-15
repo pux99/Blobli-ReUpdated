@@ -1,10 +1,10 @@
-using System;
-using System.Collections.Generic;
 using Enemies.Fungi;
 using Enemies.LightBug;
 using GemScripts;
 using Grid;
-using UnityEditor;
+using System;
+using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -14,7 +14,7 @@ using Utilities.MonoManager;
 
 namespace Utilities
 {
-    public class GameManager : MonoBehaviour, IStartable
+    public class GameManager : MonoBehaviour, IStartable, IUpdatable
     {
         public enum SunTravelDirection
         {
@@ -28,9 +28,10 @@ namespace Utilities
         [Header("Fungus in level")] [SerializeField]
         private List<FungiStats> fungus;
 
-        [Header("LightBugs in leve")] [SerializeField]
+        [Header("LightBugs in level")] [SerializeField]
         private List<LightBugStats> lightBugs;
 
+        #region Sun
         [Header("Sun")]
         [SerializeField] private Transform sun;
         [SerializeField] private SunTravelDirection sunDirection;
@@ -45,6 +46,17 @@ namespace Utilities
 
         private GridManager gridManager;
         private float previousSunX;
+        #endregion
+
+        [Header("Audio")]
+        [SerializeField] private AK.Wwise.Event startAmbience;
+        [SerializeField] private AK.Wwise.Event stopAmbience;
+
+        [Header("Audio Parameters")]
+        [SerializeField] private AK.Wwise.RTPC turnsRtpc;
+        [SerializeField] private AK.Wwise.RTPC sunExposureRtpc;
+        [SerializeField, Min(0.1f), Tooltip("Horizontal distance at which SunExposure reaches 0.")]
+        private float maxExposureDistance = 8f;
 
         public event Action OnStepTaken;
         public int TurnsTaken { get; private set; }
@@ -60,9 +72,10 @@ namespace Utilities
 
         private void Awake()
         {
+
             ServiceLocator.Instance.RegisterService(this);
 
-           ServiceLocator.Instance.GetService<CustomMonoManager>().RegisterOnStart(this);
+            ServiceLocator.Instance.GetService<CustomMonoManager>().RegisterOnStart(this);
             
             if (gemManager.gemContainer != null) gemManager.Awake();
             
@@ -71,7 +84,13 @@ namespace Utilities
 
         public void Beginning()
         {
-         StartLevel();
+            StartLevel();
+            UpdateTurnsAudio();
+            UpdateSunExposureAudio();
+
+            ServiceLocator.Instance.GetService<CustomMonoManager>().RegisterOnUpdate(this);
+
+            startAmbience.Post(gameObject);
         }
         private void StartLevel()
         {
@@ -87,12 +106,35 @@ namespace Utilities
             {
                 SetUpLightBugs();
             }
+            KillAmbience();
         }
         public void Step()
         {
             TurnsTaken++;
             UpdateSunPosition();
+            UpdateTurnsAudio();
             OnStepTaken?.Invoke();
+        }
+
+        public void Tick(float deltaTime)
+        {
+            UpdateSunExposureAudio();
+        }
+
+        private void UpdateTurnsAudio()
+        {
+            turnsRtpc.SetGlobalValue(SunProgress * 100f);
+        }
+
+        private void UpdateSunExposureAudio()
+        {
+            if (sun == null || gridManager == null) return;
+
+            float lead = SunDirection == SunTravelDirection.LeftToRight ? sunLightLead : -sunLightLead;
+            float distance = Mathf.Abs(gridManager.player.position.x - (sun.position.x + lead));
+            float exposure = (1f - Mathf.Clamp01(distance / maxExposureDistance)) * 100f;
+
+            sunExposureRtpc.SetGlobalValue(exposure);
         }
 
         private void UpdateSunPosition()
@@ -123,17 +165,33 @@ namespace Utilities
         public void ResetLevel(InputAction.CallbackContext context)
         {
             if (context.performed || context.canceled) return;
+
+            KillAmbience();
             Scene currentScene = SceneManager.GetActiveScene();
             SceneManager.LoadScene(currentScene.name);
         }
         public void Defeat()
         {
+            KillAmbience();
             SceneManager.LoadScene("DefeatScene");
+        }
+
+        public void Victory()
+        {
+            KillAmbience();
+            SceneManager.LoadScene("VictoryScene");
+        }
+
+        public void KillAmbience()
+        {
+            sunExposureRtpc.SetGlobalValue(0);
+            turnsRtpc.SetGlobalValue(0);
+            stopAmbience.Post(gameObject);
         }
 
 
         #region Fungi
-            private readonly List<Fungi> spawnedFungi = new();
+        private readonly List<Fungi> spawnedFungi = new();
             private void SetUpFungi()
             {
                 foreach (var stat in fungus)

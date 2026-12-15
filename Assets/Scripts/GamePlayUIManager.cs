@@ -34,14 +34,25 @@ public class PauseMenu
     {
         resume.onClick.AddListener(TurnOff);
         reset.onClick.AddListener(ResetLevel);
-        maimMenu.onClick.AddListener(()=>SceneManager.LoadScene(menuLevel));
-
+        maimMenu.onClick.AddListener(GoToMainMenu);
     }
 
     public void ResetLevel()
     {
+        StopAmbience();
         Scene currentScene = SceneManager.GetActiveScene();
         SceneManager.LoadScene(currentScene.name);
+    }
+
+    private void GoToMainMenu()
+    {
+        StopAmbience();
+        SceneManager.LoadScene(menuLevel);
+    }
+
+    private void StopAmbience()
+    {
+        ServiceLocator.Instance.GetService<GameManager>().KillAmbience();
     }
     private void TurnOff()
     {

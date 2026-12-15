@@ -13,6 +13,7 @@ namespace AK
 {
     namespace EVENTS
     {
+        static const AkUniqueID PLAY_AMBIENCE = 278617630U;
         static const AkUniqueID PLAY_DEATH = 1172822028U;
         static const AkUniqueID PLAY_FOOTSTEP = 1602358412U;
         static const AkUniqueID PLAY_GEM_PICKUP = 854025974U;
@@ -22,6 +23,9 @@ namespace AK
         static const AkUniqueID PLAY_UI_CLICK_DISABLED = 1099396976U;
         static const AkUniqueID PLAY_UI_HOVER = 1339559671U;
         static const AkUniqueID PLAY_WIN = 2955987680U;
+        static const AkUniqueID SET_RECINTO_ALTAR = 988945195U;
+        static const AkUniqueID SET_RECINTO_EXTERIOR = 2332336147U;
+        static const AkUniqueID STOP_AMBIENCE = 2477713992U;
     } // namespace EVENTS
 
     namespace STATES

@@ -7,7 +7,11 @@
 					<ObjectInclusionList>
 						<ObjectRef Name="Play_UI_Hover" ID="{1D214B38-7CFF-41B8-A341-84B227AE0AB6}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_UI_Click_Disabled" ID="{BB25860B-56D3-4212-B39F-360D18FF007F}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_Ambience" ID="{C9C0D603-B4D6-482E-ABEE-607FA8E1A0DB}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Set_Recinto_Altar" ID="{4B6EAB88-AEFF-4886-A38A-373825222984}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_UI_Click" ID="{EF5FB1CD-0CE5-48D2-95D2-711019BC760A}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Set_Recinto_Exterior" ID="{C4932615-0B85-4A14-97CD-DB1095D44481}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Ambience" ID="{09FE8A40-4E17-4B4F-9D93-8C68C06BFA65}" WorkUnitID="{4AFA1881-E15D-41EC-BE82-53C776B65886}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>
