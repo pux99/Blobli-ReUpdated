@@ -236,9 +236,9 @@
 													<ChildrenList>
 														<AudioFileSource Name="AMB_SunSizzle" ID="{62DD0BAB-AA1C-41FC-B7DB-FEEAB45C746E}">
 															<PropertyList>
-																<Property Name="CrossfadeDuration" Type="Real64" Value="2413.654"/>
+															<Property Name="CrossfadeDuration" Type="Real64" Value="600"/>
 																<Property Name="LoopBegin" Type="Real64" Value="2.64342549126638"/>
-																<Property Name="LoopEnd" Type="Real64" Value="14.6856971737021"/>
+															<Property Name="LoopEnd" Type="Real64" Value="3.85"/>
 																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 																<Property Name="TrimBegin" Type="Real64" Value="1.4"/>
 																<Property Name="TrimEnd" Type="Real64" Value="15.9139554827753"/>
