@@ -166,29 +166,27 @@ namespace Utilities
         {
             if (context.performed || context.canceled) return;
 
-            KillAmbience();
             Scene currentScene = SceneManager.GetActiveScene();
             SceneManager.LoadScene(currentScene.name);
         }
         public void Defeat()
         {
-            KillAmbience();
             SceneManager.LoadScene("DefeatScene");
         }
 
         public void Victory()
         {
-            KillAmbience();
             SceneManager.LoadScene("VictoryScene");
         }
 
         public void KillAmbience()
         {
-            sunExposureRtpc.SetGlobalValue(0);
-            turnsRtpc.SetGlobalValue(0);
-            stopAmbience.Post(gameObject);
+            startAmbience.Stop(gameObject, 0);
         }
-
+        private void OnDestroy()
+        {
+            KillAmbience();
+        }
 
         #region Fungi
         private readonly List<Fungi> spawnedFungi = new();
